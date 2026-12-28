@@ -1,15 +1,14 @@
 ﻿BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.9.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.10.0.
 
-NOWE W 1.9.0
-- Ciąg dalszy po epilogu: szpital w Prypeci i podziemia pod nim, noc
-  sylwestrowa 1986. Razem jest osiem poziomów i nowe zakończenie.
-- Dwa nowe potwory, Siostra i Śpiący, oraz przynęty na nie.
-- Miernik hałasu: liczy kroki, a jeśli chcesz, także twój prawdziwy głos.
-- Nowe menu z przyciskiem "Graj dalej", odświeżone postacie i potwory.
-- Noworoczne ozdoby. Wyłączysz je w ustawieniach.
+NOWE W 1.10.0
+- Ciąg dalszy historii: noc po sylwestrze, opuszczona Prypeć i archiwum
+  pod miastem. Razem jest dziesięć poziomów.
+- Dwa różne zakończenia. Wybierasz sam, na samym końcu.
+- Nowy potwór, Sobowtór, który idzie po śladach twoich butów, i przynęta
+  na niego: Legitymacja.
+- Ślady na śniegu i w kurzu. Kucając, nie zostawiasz ich.
 - W sieci wszyscy muszą mieć tę samą wersję gry.
-
 POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
 1. Blok 4        Trzy bezpieczniki, agregat, taśma ze sterowni i śluza.
 2. Instytut      To samo zadanie w innym budynku.
@@ -24,6 +23,10 @@ POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
 7. Szpital       Zbierz karty chorych, weź leki, podłącz kroplówki, nastaw
                  gramofon i zachowaj ciszę, aż wszyscy zasną.
 8. Podziemia     Zbierz skażone ubrania i zdąż na autobus przed północą.
+9. Miasto        Znajdź dowody, kim jesteś, idź po śladach swoich butów
+                 do kina i zejdź pod ziemię.
+10. Archiwum     Odsłuchaj taśmy numeru 317, wskaż prawdziwego człowieka
+                 wśród kopii i zdecyduj, co z ostatnią taśmą.
 Zabierasz ze sobą baterie i nakrętki, a dawka maleje o połowę.
 
 EKWIPUNEK
@@ -32,10 +35,11 @@ Budzik       Przynęta na Pełzacza. Po chwili dzwoni.
 Lustro       Przynęta na Manekina. Staje przed odbiciem i zapomina o tobie.
 Lampka       Przynęta na Siostrę. Idzie do jej światła.
 Pozytywka    Przynęta na Śpiącego. Usypia go z powrotem.
+Legitymacja  Przynęta na Sobowtóra. Staje i ogląda swoje zdjęcie.
 Raca         Przez 35 sekund żaden potwór nie wejdzie w jej światło.
 Adrenalina   Przez 14 sekund biegniesz bez zmęczenia.
 Maska        Przez 60 sekund skażenie nie podnosi dawki.
-Przedmiot wybierasz klawiszami 1-8 albo Tab, a używasz klawiszem X.
+Przedmiot wybierasz klawiszami 1-9 albo Tab, a używasz klawiszem X.
 Na telefonie dotknij go w pasku u góry, a drugi raz, żeby użyć.
 
 POTWORY
@@ -44,6 +48,8 @@ Pełzacz   Ślepy. Rzuca się tam, gdzie usłyszy dźwięk. Nakrętka go odciąg
 Manekin   Rusza się tylko wtedy, gdy nikt na niego nie patrzy.
 Siostra   Idzie za światłem. Zgaś latarkę i zejdź jej z drogi.
 Śpiący    Śpi, dopóki jest cicho. Obok niego idź w kucki i nic nie mów.
+Sobowtór  Idzie po śladach twoich butów. W kucki ich nie zostawiasz. Latarki
+          nie zauważa, ale z bliska widzi dobrze.
 
 MIERNIK HAŁASU I MIKROFON
 Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
@@ -68,6 +74,7 @@ w menu pod "Film: noc próby".
 Po szóstym poziomie leci film o ewakuacji, a po nim epilog w Prypeci (każdy
 pominiesz osobno). Epilog obejrzysz potem jeszcze raz z menu.
 Potem grasz dalej w szpitalu, a po ósmym poziomie leci film o północy.
+Po dziesiątym poziomie leci jedno z dwóch zakończeń, zależnie od wyboru.
 
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
@@ -90,7 +97,7 @@ E lub lewy klawisz użyj, przytrzymaj, wyjdź z szafki
 F                  latarka
 R                  wymiana baterii
 G lub Q            rzut nakrętką
-1-8 lub Tab        wybór przedmiotu
+1-9 lub Tab        wybór przedmiotu
 X                  użycie przedmiotu
 T                  umiejętność roli
 M                  minimapa: pokaż albo ukryj
