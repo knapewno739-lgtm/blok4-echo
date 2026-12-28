@@ -1,0 +1,138 @@
+BLOK 4: ECHO
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.7.0.
+
+NOWE W 1.7.0
+- Minimapa w rogu: ty, kierunek patrzenia i pozostali gracze.
+- Gra przez internet, także z różnych sieci.
+- Nowe wersje pobierają się z GitHuba, prosto z menu gry.
+- W sieci wszyscy muszą mieć tę samą wersję gry.
+
+POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
+1. Blok 4        Trzy bezpieczniki, agregat, taśma ze sterowni i śluza.
+2. Instytut      To samo zadanie w innym budynku.
+3. Maszynownia   Zakręć parę, spuść wodę z basenu i uciekaj przed wybuchem
+                 turbiny. Czas leci.
+4. Tunele        Ciemno, prądu nie będzie. Znajdź trzech badaczy
+                 i zaprowadź ich do schronu.
+5. Łączność      Zbierz cyfry szyfru, włącz nadajnik i utrzymaj nadawanie,
+                 dopóki ktoś nie odpowie.
+6. Ewakuacja     Odkręć hydranty dla straży, znajdź ocalałych, wezwij do
+                 nich żołnierzy i wsiądź do ciężarówki.
+Zabierasz ze sobą baterie i nakrętki, a dawka maleje o połowę.
+
+EKWIPUNEK
+Magnetofon   Przynęta na Echo. Ludzki głos ściąga je nawet w pościgu.
+Budzik       Przynęta na Pełzacza. Po chwili dzwoni.
+Lustro       Przynęta na Manekina. Staje przed odbiciem i zapomina o tobie.
+Raca         Przez 35 sekund żaden potwór nie wejdzie w jej światło.
+Adrenalina   Przez 14 sekund biegniesz bez zmęczenia.
+Maska        Przez 60 sekund skażenie nie podnosi dawki.
+Przedmiot wybierasz klawiszami 1-6 albo Tab, a używasz klawiszem X.
+Na telefonie dotknij go w pasku u góry, a drugi raz, żeby użyć.
+
+POTWORY
+Echo      Słabo widzi, dobrze słyszy. Jest na każdym poziomie.
+Pełzacz   Ślepy. Rzuca się tam, gdzie usłyszy dźwięk. Nakrętka go odciąga.
+Manekin   Rusza się tylko wtedy, gdy nikt na niego nie patrzy.
+
+ŚLEDZENIE PROMIENI (tylko Windows i karta NVIDIA RTX)
+Włącza się samo, jeśli karta to potrafi. Kałuże i mokre podłogi odbijają
+wtedy pokój, ludzi i potwory, a światło latarki odbija się od ścian.
+W "Ustawienia", "Promienie RTX" wybierasz: Pełne, Zwykłe (szybsze) albo
+Wyłączone. Na innych kartach i na telefonie tej opcji nie ma.
+
+FILM
+Przed pierwszą grą leci film (półtorej minuty): co się stało tej nocy i po co
+tu wchodzisz. Pominiesz go klawiszem Esc albo przyciskiem "Pomiń". Potem jest
+w menu pod "Film: noc próby".
+
+WINDOWS
+Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
+Jeśli Windows pokaże niebieskie okno "System Windows ochronił ten komputer":
+"Więcej informacji", potem "Uruchom mimo to". Pojawia się, bo plik nie ma
+płatnego podpisu wydawcy.
+
+ANDROID (7.0 lub nowszy, telefon 64-bitowy)
+1. Skopiuj Android\Blok4.apk na telefon (kabel, dysk w chmurze itp.).
+2. Otwórz plik na telefonie i pozwól na instalację z tego źródła.
+3. Jeśli gra się przycina, obniż jakość grafiki w ustawieniach.
+4. Masz starszą wersję? Zainstaluj nową na wierzch, bez usuwania starej.
+
+STEROWANIE NA KOMPUTERZE
+W A S D            ruch
+Mysz               rozglądanie się
+Shift              bieg (głośny, męczy)
+Ctrl lub C         kucanie (prawie bezgłośne)
+E lub lewy klawisz użyj, przytrzymaj, wyjdź z szafki
+F                  latarka
+R                  wymiana baterii
+G lub Q            rzut nakrętką
+1-6 lub Tab        wybór przedmiotu
+X                  użycie przedmiotu
+T                  umiejętność roli
+M                  minimapa: pokaż albo ukryj
+Esc                pauza
+F1 lub `           konsola
+
+STEROWANIE NA TELEFONIE
+Lewa strona ekranu   drążek ruchu (wypchnij daleko w przód, aby biec)
+Prawa strona ekranu  przeciągaj, aby się rozglądać
+Przyciski            użyj, latarka, kucanie, bieg, rzut, bateria, umiejętność
+
+MINIMAPA
+Strzałka to ty, kropki to pozostali gracze w kolorach swoich ról, a krzyżyk
+to ktoś, kto leży. Potworów na niej nie ma. Kto gra Echem, nie widzi na niej
+ludzi. Wyłączysz ją w ustawieniach.
+
+GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
+1. Jedna osoba: "Gra z innymi", potem pod "Załóż grę" wybiera "Internet".
+2. U pozostałych w menu pojawia się "Dołącz do gry online". Wybierają grę
+   z listy. Gdy nikt nie założył gry, tej opcji nie ma.
+3. Każdy wybiera rolę, host naciska "Zaczynamy".
+- Grę na liście widzi każdy, kto ma tę samą wersję, i może do niej wejść.
+- Lista gier idzie przez darmowe publiczne serwery (HiveMQ i EMQX). Trafia tam
+  nazwa hosta, poziom i liczba graczy. Nie wpisuj w nazwie swoich danych.
+  Adresy do połączenia są zaszyfrowane i zna je tylko host i dołączający.
+- Niektóre sieci, głównie komórkowe, blokują takie połączenia. Wtedy niech grę
+  założy ktoś inny albo zmieńcie sieć na Wi-Fi.
+- Internet w grze wyłączysz w ustawieniach. Wyłącza to też aktualizacje.
+
+AKTUALIZACJE
+Gdy jest nowa wersja, na dole menu pojawia się "Nowa wersja".
+Windows: gra sama pobierze plik, sprawdzi go i włączy się w nowej wersji.
+Android: otworzy się przeglądarka z plikiem do pobrania. Otwórz go i potwierdź
+instalację. Postęp w grze zostaje.
+Strona gry: https://github.com/knapewno739-lgtm/blok4-echo
+
+GRA W SIECI WI-FI (2 do 4 osób, bez internetu)
+1. Wszyscy łączą się z tą samą siecią Wi-Fi.
+2. Jedna osoba: "Gra z innymi", potem pod "Załóż grę" wybiera "Wi-Fi".
+3. Pozostali: "Gra z innymi" i wybierają grę z listy. Jeśli lista jest
+   pusta, wpisują adres, który host widzi w poczekalni.
+4. Każdy wybiera rolę, host naciska "Zaczynamy".
+- Gdy Windows zapyta o zaporę, pozwól na dostęp w sieciach prywatnych.
+  Bez tego inni nie dołączą do gry założonej na tym komputerze.
+- Sieć dla gości często blokuje połączenia między urządzeniami.
+- Kto padnie, może zostać podniesiony: podejdź i przytrzymaj "użyj".
+  Koniec jest wtedy, gdy leżą wszyscy.
+
+ROLE
+Fizyk         Pochłania prawie o połowę mniejszą dawkę. Odczyt pokazuje na
+              chwilę, gdzie jest Echo i dokąd iść.
+Inżynier      Uruchamia, otwiera i podnosi dwa razy szybciej, ma więcej
+              nakrętek. Wabik to radio, które ściąga Echo
+              i Pełzacza.
+Echo (bonus)  Tylko w sieci, jedna osoba. Grasz potworem i polujesz na resztę.
+              Lewy przycisk myszy atakuje, Krzyk zdradza, gdzie są ludzie.
+
+KONSOLA
+Klawisz F1 lub `, na telefonie przycisk "Konsola" w menu i w pauzie.
+Wpisz "pomoc", żeby zobaczyć listę komend.
+Czas z przebiegu z komendami nie liczy się do rekordu.
+
+RADY
+- Ono słabo widzi, ale dobrze słyszy. Kucaj, gdy jest blisko.
+- Nakrętka rzucona w inną stronę odciągnie jego uwagę.
+- Szafka chroni tylko wtedy, gdy nie widziało, jak do niej wchodzisz.
+- Gdy licznik Geigera szaleje, zawróć. Dawka się sumuje.
+- Najlepiej grać w słuchawkach.
