@@ -1,10 +1,9 @@
-BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.7.0.
+﻿BLOK 4: ECHO
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.8.0.
 
-NOWE W 1.7.0
-- Minimapa w rogu: ty, kierunek patrzenia i pozostali gracze.
-- Gra przez internet, także z różnych sieci.
-- Nowe wersje pobierają się z GitHuba, prosto z menu gry.
+NOWE W 1.8.0
+- Epilog: po szóstym poziomie wojsko wywozi ocalałych do szpitala w Prypeci.
+- Ekipa: komenda "team" w konsoli przywołuje do czterech towarzyszy.
 - W sieci wszyscy muszą mieć tę samą wersję gry.
 
 POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
@@ -45,6 +44,8 @@ FILM
 Przed pierwszą grą leci film (półtorej minuty): co się stało tej nocy i po co
 tu wchodzisz. Pominiesz go klawiszem Esc albo przyciskiem "Pomiń". Potem jest
 w menu pod "Film: noc próby".
+Po szóstym poziomie leci film o ewakuacji, a po nim epilog w Prypeci (każdy
+pominiesz osobno). Epilog obejrzysz potem jeszcze raz z menu.
 
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
@@ -129,6 +130,16 @@ KONSOLA
 Klawisz F1 lub `, na telefonie przycisk "Konsola" w menu i w pauzie.
 Wpisz "pomoc", żeby zobaczyć listę komend.
 Czas z przebiegu z komendami nie liczy się do rekordu.
+
+EKIPA (komendy w konsoli, w grze sieciowej tylko u hosta)
+team          przywołuje trzy osoby, a wpisane drugi raz odsyła je
+team 1-4      tyle osób ma z tobą iść: Borys, Paweł, Igor i Marek
+team stój     czekają w miejscu
+team chodź    znowu idą za tobą
+team tu       zjawiają się przy tobie
+team off      odsyła wszystkich
+Ekipa sama szuka, robi zadania, podnosi leżących i odciąga potwory
+przynętami. Gra kończy się dopiero wtedy, gdy leżą wszyscy.
 
 RADY
 - Ono słabo widzi, ale dobrze słyszy. Kucaj, gdy jest blisko.
