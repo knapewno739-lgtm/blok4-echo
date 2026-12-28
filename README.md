@@ -15,14 +15,19 @@ Od wersji 1.7.0 gra sama pokazuje w menu, że jest nowa wersja.
 
 ## Co jest w grze
 
-- Sześć poziomów, od śluzy Bloku 4 po ewakuację, a na koniec epilog w szpitalu w Prypeci.
-- Trzy potwory. Każdy poluje inaczej i na każdego działa inna przynęta.
+- Osiem poziomów, od śluzy Bloku 4 przez ewakuację po szpital w Prypeci w noc sylwestrową 1986.
+- Pięć potworów. Każdy poluje inaczej i na każdego działa inna przynęta.
+- Miernik hałasu. Potwory słyszą kroki, a po włączeniu mikrofonu także twój prawdziwy głos.
 - Gra przez internet i w sieci Wi-Fi, komputery i telefony razem.
 - Ekipa do czterech towarzyszy sterowanych przez grę (komenda `team` w konsoli).
 - Trzy role: Fizyk, Inżynier i Echo, czyli gracz sterujący potworem.
 - Śledzenie promieni na kartach NVIDIA RTX.
 
 Sterowanie i zasady: [INSTRUKCJA.txt](INSTRUKCJA.txt)
+
+## Mikrofon a prywatność
+
+Mikrofon jest domyślnie wyłączony. Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie zapisuje i nie wysyła.
 
 ## Gra przez internet a prywatność
 
