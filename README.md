@@ -1,42 +1,73 @@
-# BLOK 4: ECHO
+<p align="center">
+  <img src="grafika/baner.jpg" alt="BLOK 4: ECHO. Czarnobyl, 1986. Ktoś wciąż nadaje." width="100%">
+</p>
 
-Horror z pierwszej osoby. Czarnobyl, 1986. Sam albo w grupie do czterech osób, na Windows i Androidzie.
+<p align="center">
+  Horror z pierwszej osoby. Po taśmę do Bloku 4 weszło siedmiu badaczy, a wróciło trzech.<br>
+  Budzisz się w schronie pod dworcem. Zamiast nazwiska masz plakietkę z numerem 317.
+</p>
 
-![Korytarz Bloku 4 w świetle latarki](zrzut.jpg)
+<p align="center">
+  <a href="https://github.com/knapewno739-lgtm/blok4-echo/releases/latest/download/Blok4.exe"><img src="grafika/pobierz-windows.png" alt="Pobierz na Windows: Blok4.exe" width="360"></a>
+  &nbsp;
+  <a href="https://github.com/knapewno739-lgtm/blok4-echo/releases/latest/download/Blok4.apk"><img src="grafika/pobierz-android.png" alt="Pobierz na Androida: Blok4.apk" width="360"></a>
+</p>
 
-## Pobierz
+<p align="center">
+  <a href="https://github.com/knapewno739-lgtm/blok4-echo/releases/latest">Co nowego</a> ·
+  <a href="INSTRUKCJA.txt">Instrukcja</a> ·
+  <a href="#instalacja">Instalacja</a> ·
+  <a href="#prywatność">Prywatność</a>
+</p>
 
-**[Najnowsza wersja](https://github.com/knapewno739-lgtm/blok4-echo/releases/latest)**
+![Korytarz Bloku 4, a w świetle latarki stoi Echo](grafika/gra.jpg)
 
-- **Windows:** pobierz `Blok4.exe` i uruchom. Niczego nie trzeba instalować. Plik nie ma płatnego podpisu wydawcy, więc Windows może pokazać ostrzeżenie: „Więcej informacji”, potem „Uruchom mimo to”.
-- **Android 7.0 lub nowszy (64-bitowy):** pobierz `Blok4.apk`, otwórz go i pozwól na instalację.
+## Kampania
 
-Od wersji 1.7.0 gra sama pokazuje w menu, że jest nowa wersja.
+Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Na końcu czekają dwa zakończenia.
 
-## Co jest w grze
+| | |
+|:---:|:---:|
+| ![Mapa strefy z dziennikiem](grafika/mapa.jpg) | ![Rozmowa z Bolcem w warsztacie](grafika/rozmowa.jpg) |
+| **Mapa strefy.** Do otwartych miejsc możesz wracać. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
+| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Manekin w bloku mieszkalnym](grafika/manekin.jpg) |
+| **Siostra** idzie za światłem. Zgaś latarkę. | **Manekin** rusza się, gdy nikt na niego nie patrzy. |
 
-- Kampania: 4 akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw. Dwa zakończenia.
-- Baza z mieszkańcami, rozmowy z wyborem odpowiedzi i scenki z polskimi głosami.
-- Pięć zadań pobocznych z nagrodami na resztę gry. Gra zapisuje się sama.
-- Sześć potworów. Każdy poluje inaczej i na każdego działa inna przynęta.
-- Miernik hałasu. Potwory słyszą kroki, a po włączeniu mikrofonu także twój prawdziwy głos.
-- Kampania w grupie albo szybka ucieczka, przez internet i w sieci Wi-Fi, komputery i telefony razem.
-- Ekipa do czterech towarzyszy sterowanych przez grę (komenda `team` w konsoli).
-- Trzy role: Fizyk, Inżynier i Echo, czyli gracz sterujący potworem.
-- Śledzenie promieni na kartach NVIDIA RTX.
+## Co cię tam słucha
 
-Sterowanie i zasady: [INSTRUKCJA.txt](INSTRUKCJA.txt)
+| Potwór | Jak poluje | Przynęta |
+|---|---|---|
+| **Echo** | słabo widzi, dobrze słyszy | magnetofon |
+| **Pełzacz** | jest ślepy i rzuca się na dźwięk | budzik |
+| **Manekin** | rusza się, gdy nie patrzysz | lustro |
+| **Siostra** | idzie za światłem | lampka |
+| **Śpiący** | budzi go bieg i głos | pozytywka |
+| **Sobowtór** | idzie po śladach twoich butów | legitymacja |
 
-## Mikrofon a prywatność
+Miernik na ekranie pokazuje, jak daleko cię słychać. Po włączeniu mikrofonu potwory słyszą też twój prawdziwy głos.
 
-Mikrofon jest domyślnie wyłączony. Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie zapisuje i nie wysyła.
+## Razem
 
-## Gra przez internet a prywatność
+- **Od 2 do 4 osób** przez internet albo Wi-Fi, komputery i telefony w jednej grze.
+- **Kampania w grupie** albo szybka ucieczka z jednego miejsca.
+- **Trzy role:** Fizyk, Inżynier i Echo, czyli gracz sterujący potworem (tylko w szybkiej ucieczce).
+- **Ekipa sterowana przez grę:** do czterech towarzyszy, komenda `team` w konsoli.
 
-Gdy zakładasz grę w internecie, na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom i liczba graczy. Widzi je każdy, kto ma tę samą wersję gry. Adresy potrzebne do połączenia są zaszyfrowane, a sama rozgrywka idzie bezpośrednio między graczami. Internet w grze można wyłączyć w ustawieniach.
+Wszyscy muszą mieć tę samą wersję gry.
+
+## Instalacja
+
+**Windows.** Pobierz `Blok4.exe` i uruchom. Plik nie ma płatnego podpisu wydawcy, więc Windows może pokazać ostrzeżenie. Wybierz „Więcej informacji”, potem „Uruchom mimo to”. Na kartach NVIDIA RTX działa śledzenie promieni.
+
+**Android 7.0 lub nowszy (64-bitowy).** Pobierz `Blok4.apk`, otwórz go i pozwól na instalację z tego źródła.
+
+O nowej wersji gra powie sama, na dole menu.
+
+## Prywatność
+
+- **Mikrofon** jest domyślnie wyłączony. Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie zapisuje i nie wysyła.
+- **Gra przez internet.** Na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom i liczba graczy. Widzi je każdy, kto ma tę samą wersję. Adresy do połączenia są zaszyfrowane, a rozgrywka idzie bezpośrednio między graczami. Internet wyłączysz w ustawieniach.
 
 ---
 
-Gra korzysta z silnika Godot Engine. Licencje: [LICENCJE.txt](LICENCJE.txt)
-
-Głosy postaci są syntetyczne: program [Piper](https://github.com/rhasspy/piper), polskie głosy darkman, gosia i mc_speech.
+<sub>Silnik: Godot Engine. Głosy postaci są syntetyczne: <a href="https://github.com/rhasspy/piper">Piper</a>, polskie głosy darkman, gosia i mc_speech. <a href="LICENCJE.txt">Licencje</a></sub>
