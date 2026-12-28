@@ -15,10 +15,12 @@ Od wersji 1.7.0 gra sama pokazuje w menu, że jest nowa wersja.
 
 ## Co jest w grze
 
-- Dziesięć poziomów, od śluzy Bloku 4 przez ewakuację i szpital w Prypeci po opuszczone miasto i archiwum pod nim. Dwa zakończenia.
+- Kampania: 4 akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw. Dwa zakończenia.
+- Baza z mieszkańcami, rozmowy z wyborem odpowiedzi i scenki z polskimi głosami.
+- Pięć zadań pobocznych z nagrodami na resztę gry. Gra zapisuje się sama.
 - Sześć potworów. Każdy poluje inaczej i na każdego działa inna przynęta.
 - Miernik hałasu. Potwory słyszą kroki, a po włączeniu mikrofonu także twój prawdziwy głos.
-- Gra przez internet i w sieci Wi-Fi, komputery i telefony razem.
+- Kampania w grupie albo szybka ucieczka, przez internet i w sieci Wi-Fi, komputery i telefony razem.
 - Ekipa do czterech towarzyszy sterowanych przez grę (komenda `team` w konsoli).
 - Trzy role: Fizyk, Inżynier i Echo, czyli gracz sterujący potworem.
 - Śledzenie promieni na kartach NVIDIA RTX.
@@ -36,3 +38,5 @@ Gdy zakładasz grę w internecie, na publiczne serwery HiveMQ i EMQX trafia nazw
 ---
 
 Gra korzysta z silnika Godot Engine. Licencje: [LICENCJE.txt](LICENCJE.txt)
+
+Głosy postaci są syntetyczne: program [Piper](https://github.com/rhasspy/piper), polskie głosy darkman, gosia i mc_speech.
