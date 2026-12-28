@@ -1,12 +1,21 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.4.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.0.0.
+
+NOWE W 3.0.0
+- Dwa nowe akty, pięć lat po wybuchu: 8 misji. Ludzie wracają do Prypeci,
+  a wojsko i oddział specjalny "Zielnik" usuwają to, co zostało.
+- Nowe miejsca: Prypeć, Szkoła nr 3 i Sarkofag.
+- Nowe potwory: Piołun i Likwidator.
+- Polowanie: wabisz potwora w światło reflektora, a oddział go likwiduje.
+- Rozglądanie się myszą jest płynniejsze i dokładniejsze.
+- Kampania skończona w starszej wersji rusza dalej z tego samego zapisu.
+- W sieci wszyscy muszą mieć wersję 3.0.0.
 
 NOWE W 2.1.0
 - W bazie i wszędzie poza misją bateria, nakrętki i przedmioty odnawiają się
   i nie mają limitu. Zużywają się dopiero na misji.
 - Kampania przez internet ma czterocyfrowy kod. Wejdzie tylko ten, komu host
   go poda.
-- W sieci wszyscy muszą mieć wersję 2.2.0 lub nowszą. Zapis kampanii zostaje.
 
 NOWE W 2.0.0
 - Zamiast poziomów po kolei jest jedna długa kampania: 4 akty, 22 misje
@@ -35,16 +44,21 @@ Sprzęt       Gdy wyjmiesz go z szafy w bazie, poza misją nie ma limitu
              (znak nieskończoności na ekranie). Na każdą misję jedziesz
              z pełnymi kieszeniami, ale tam wszystko się zużywa. Oblężenie
              bazy też jest misją.
-Zakończenia  Są dwa. Wybierasz sam, w Archiwum.
+Zakończenia  Wybierasz sam: raz w Archiwum i drugi raz w Sarkofagu.
+Polowanie    Zapal reflektor, odejdź od niego i czekaj. Świeci 45 sekund.
+             Gdy potwór wejdzie w światło, strzela oddział. Nie stój wtedy
+             na linii strzału.
 
 MIEJSCA
 Baza, Blok 4, Instytut, Maszynownia, Osiedle, Łączność, Tunele, Hotel Polesie,
-Ewakuacja, Szpital, Podziemia, Miasto i Archiwum.
+Ewakuacja, Szpital, Podziemia, Miasto i Archiwum. Pięć lat później także
+Prypeć, Szkoła nr 3 i Sarkofag.
+
 EKWIPUNEK
 Magnetofon   Przynęta na Echo. Ludzki głos ściąga je nawet w pościgu.
-Budzik       Przynęta na Pełzacza. Po chwili dzwoni.
+Budzik       Przynęta na Pełzacza i Likwidatora. Po chwili dzwoni.
 Lustro       Przynęta na Manekina. Staje przed odbiciem i zapomina o tobie.
-Lampka       Przynęta na Siostrę. Idzie do jej światła.
+Lampka       Przynęta na Siostrę i Piołuna. Idą do jej światła.
 Pozytywka    Przynęta na Śpiącego. Usypia go z powrotem.
 Legitymacja  Przynęta na Sobowtóra. Staje i ogląda swoje zdjęcie.
 Raca         Przez 35 sekund żaden potwór nie wejdzie w jej światło.
@@ -61,6 +75,9 @@ Siostra   Idzie za światłem. Zgaś latarkę i zejdź jej z drogi.
 Śpiący    Śpi, dopóki jest cicho. Obok niego idź w kucki i nic nie mów.
 Sobowtór  Idzie po śladach twoich butów. W kucki ich nie zostawiasz. Latarki
           nie zauważa, ale z bliska widzi dobrze.
+Piołun    Po ciemku widzi tylko z bliska. Latarkę widzi z daleka i przy niej
+          przyspiesza, więc ją zgaś.
+Likwidator  Widzi tylko to, co się rusza. Zastygnij, a po chwili odejdzie.
 
 MIERNIK HAŁASU I MIKROFON
 Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
@@ -81,7 +98,9 @@ Wyłączone. Na innych kartach i na telefonie tej opcji nie ma.
 FILM
 Przed nową grą leci film (półtorej minuty): co się stało tej nocy. Pominiesz
 go klawiszem Esc albo przyciskiem "Pomiń". Potem jest w menu pod "Film: noc
-próby". Filmy lecą też po ewakuacji, o północy i na końcu.
+próby". Filmy lecą też po ewakuacji, o północy, pięć lat później
+i na końcu.
+
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
 Jeśli Windows pokaże niebieskie okno "System Windows ochronił ten komputer":

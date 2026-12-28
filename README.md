@@ -24,7 +24,7 @@
 
 ## Kampania
 
-Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Na końcu czekają dwa zakończenia.
+Sześć aktów, 30 misji i 16 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Dwa razy decydujesz, jak to się skończy.
 
 | | |
 |:---:|:---:|
@@ -32,6 +32,13 @@ Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać
 | **Ucieczka.** Mapka, miernik hałasu i dawka na ekranie. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
 | ![Sterownia w noc próby](grafika/sterownia.jpg) | ![Mapa strefy z dziennikiem](grafika/mapa.jpg) |
 | **Filmy.** Noc próby, wybuch i to, co było potem. | **Mapa strefy.** Do otwartych miejsc możesz wracać. |
+
+### Pięć lat później
+
+Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się światła, a oddział specjalny „Zielnik” ma usunąć to, co zostało po wybuchu. Ty wabisz potwory w światło reflektora, a żołnierze robią resztę.
+
+![Oddział Zielnik na punkcie kontrolnym w Prypeci](grafika/oddzial.jpg)
+
 ## Co cię tam słucha
 
 | | |
@@ -40,6 +47,8 @@ Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać
 | **Siostra** | **Manekin** |
 | ![Pełzacz na podłodze hotelu](grafika/pelzacz.jpg) | ![Sobowtór w archiwum, za nim Echo](grafika/sobowtor.jpg) |
 | **Pełzacz** | **Sobowtór** |
+| ![Piołun na korytarzu w Prypeci](grafika/piolun.jpg) | ![Likwidator w sarkofagu](grafika/likwidator.jpg) |
+| **Piołun** | **Likwidator** |
 
 <p align="center"><sub>Ujęcia z potworami zrobiono w grze z włączonym śledzeniem promieni (RTX).</sub></p>
 
@@ -51,6 +60,8 @@ Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać
 | **Siostra** | idzie za światłem | lampka |
 | **Śpiący** | budzi go bieg i głos | pozytywka |
 | **Sobowtór** | idzie po śladach twoich butów | legitymacja |
+| **Piołun** | widzi z daleka twoją latarkę | lampka |
+| **Likwidator** | widzi tylko to, co się rusza | budzik |
 
 Miernik na ekranie pokazuje, jak daleko cię słychać. Po włączeniu mikrofonu potwory słyszą też twój prawdziwy głos.
 
