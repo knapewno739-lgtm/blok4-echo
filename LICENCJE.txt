@@ -22,6 +22,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
+Głosy postaci
+
+Nagrane z góry programem Piper (licencja MIT, Copyright (c) 2022 Michael Hansen).
+Modele głosów: darkman i gosia (dane: OHF-Voice/voice-datasets, CC0) oraz mc_speech
+(dane: The MC Speech Dataset, CC0). Program i modele nie są częścią gry.
+
+
 Składniki silnika i ich licencje
 
 Godot Engine
