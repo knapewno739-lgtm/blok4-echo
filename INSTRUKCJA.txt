@@ -1,5 +1,5 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.0.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.0.1.
 
 NOWE W 3.0.0
 - Dwa nowe akty, pięć lat po wybuchu: 8 misji. Ludzie wracają do Prypeci,
@@ -156,6 +156,9 @@ GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
   Adresy do połączenia są zaszyfrowane i zna je tylko host i dołączający.
 - Niektóre sieci, głównie komórkowe, blokują takie połączenia. Wtedy niech grę
   założy ktoś inny albo zmieńcie sieć na Wi-Fi.
+- Po misji wszyscy zostają połączeni. Następne miejsce wybiera host na mapie.
+  Esc na tej mapie nic nie robi. Z gry wychodzi przycisk pod dziennikiem,
+  naciśnięty dwa razy.
 - Internet w grze wyłączysz w ustawieniach. Wyłącza to też aktualizacje.
 
 AKTUALIZACJE
