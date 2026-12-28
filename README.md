@@ -57,6 +57,7 @@ Miernik na ekranie pokazuje, jak daleko cię słychać. Po włączeniu mikrofonu
 ## Razem
 
 - **Od 2 do 4 osób** przez internet albo Wi-Fi, komputery i telefony w jednej grze.
+- **Kampania online na kod.** Host podaje cztery cyfry i wchodzą tylko ci, którzy je mają.
 - **Kampania w grupie** albo szybka ucieczka z jednego miejsca.
 - **Trzy role:** Fizyk, Inżynier i Echo, czyli gracz sterujący potworem (tylko w szybkiej ucieczce).
 - **Ekipa sterowana przez grę:** do czterech towarzyszy, komenda `team` w konsoli.
@@ -74,7 +75,7 @@ O nowej wersji gra powie sama, na dole menu.
 ## Prywatność
 
 - **Mikrofon** jest domyślnie wyłączony. Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie zapisuje i nie wysyła.
-- **Gra przez internet.** Na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom i liczba graczy. Widzi je każdy, kto ma tę samą wersję. Adresy do połączenia są zaszyfrowane, a rozgrywka idzie bezpośrednio między graczami. Internet wyłączysz w ustawieniach.
+- **Gra przez internet.** Na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom, liczba graczy i informacja, że gra jest na kod. Widzi to każdy, kto ma tę samą wersję, ale samego kodu tam nie ma. Adresy do połączenia są zaszyfrowane, a rozgrywka idzie bezpośrednio między graczami. Internet wyłączysz w ustawieniach.
 
 ---
 

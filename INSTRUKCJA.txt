@@ -1,5 +1,12 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.0.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.1.0.
+
+NOWE W 2.1.0
+- W bazie i wszędzie poza misją bateria, nakrętki i przedmioty odnawiają się
+  i nie mają limitu. Zużywają się dopiero na misji.
+- Kampania przez internet ma czterocyfrowy kod. Wejdzie tylko ten, komu host
+  go poda.
+- W sieci wszyscy muszą mieć wersję 2.1.0. Zapis kampanii zostaje.
 
 NOWE W 2.0.0
 - Zamiast poziomów po kolei jest jedna długa kampania: 4 akty, 22 misje
@@ -8,8 +15,7 @@ NOWE W 2.0.0
 - Rozmowy i scenki z wyborem odpowiedzi. Wszystkie kwestie mają polski głos.
 - Nowe wnętrza: baza, blok mieszkalny i hotel. Razem trzynaście miejsc.
 - Pięć zadań pobocznych z nagrodami na resztę gry.
-- Stary postęp i rekordy są wyzerowane. Każdy zaczyna od początku.
-- W sieci wszyscy muszą mieć tę samą wersję gry.
+- Postęp i rekordy sprzed 2.0.0 są wyzerowane.
 
 KAMPANIA
 Gra zapisuje się sama: po każdym kroku zadania i przy każdym wyjeździe.
@@ -25,6 +31,10 @@ Rozmowy      Odpowiedź wybierasz klawiszami 1-4, myszą albo dotknięciem.
              Scenkę pominiesz klawiszem Esc albo przyciskiem "Pomiń".
 Zadania      Szukaj rzeczy, o które proszą ludzie z bazy. Za komplet dostajesz
 poboczne     coś na stałe, na przykład cichsze buty.
+Sprzęt       Gdy wyjmiesz go z szafy w bazie, poza misją nie ma limitu
+             (znak nieskończoności na ekranie). Na każdą misję jedziesz
+             z pełnymi kieszeniami, ale tam wszystko się zużywa. Oblężenie
+             bazy też jest misją.
 Zakończenia  Są dwa. Wybierasz sam, w Archiwum.
 
 MIEJSCA
@@ -113,12 +123,17 @@ ludzi. Wyłączysz ją w ustawieniach.
 
 GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
 1. Jedna osoba: "Gra z innymi", potem pod "Załóż grę" wybiera "Internet".
-2. U pozostałych w menu pojawia się "Dołącz do gry online". Wybierają grę
-   z listy. Gdy nikt nie założył gry, tej opcji nie ma.
-3. Każdy wybiera rolę, host naciska "Zaczynamy".
-- Grę na liście widzi każdy, kto ma tę samą wersję, i może do niej wejść.
+2. W poczekalni hosta widać kod, cztery cyfry. Host podaje go znajomym.
+3. U pozostałych w menu pojawia się "Dołącz do gry online". Wpisują kod
+   i naciskają "Dołącz z kodem" albo wybierają grę z listy. Gdy nikt nie
+   założył gry, tej opcji nie ma.
+4. Każdy wybiera rolę, host naciska "Zaczynamy".
+- Kod jest nowy przy każdej założonej grze i dotyczy tylko kampanii. Do
+  szybkiej ucieczki może wejść każdy, kto ma tę samą wersję.
+- Po pięciu złych kodach host przez pół minuty nikogo nie wpuszcza.
+- Grę na liście widzi każdy, kto ma tę samą wersję, ale kodu tam nie ma.
 - Lista gier idzie przez darmowe publiczne serwery (HiveMQ i EMQX). Trafia tam
-  nazwa hosta, poziom i liczba graczy. Nie wpisuj w nazwie swoich danych.
+  nazwa hosta, poziom, liczba graczy i to, czy gra jest na kod. Nie wpisuj w nazwie swoich danych.
   Adresy do połączenia są zaszyfrowane i zna je tylko host i dołączający.
 - Niektóre sieci, głównie komórkowe, blokują takie połączenia. Wtedy niech grę
   założy ktoś inny albo zmieńcie sieć na Wi-Fi.
