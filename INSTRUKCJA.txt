@@ -1,9 +1,13 @@
 ﻿BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.8.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.9.0.
 
-NOWE W 1.8.0
-- Epilog: po szóstym poziomie wojsko wywozi ocalałych do szpitala w Prypeci.
-- Ekipa: komenda "team" w konsoli przywołuje do czterech towarzyszy.
+NOWE W 1.9.0
+- Ciąg dalszy po epilogu: szpital w Prypeci i podziemia pod nim, noc
+  sylwestrowa 1986. Razem jest osiem poziomów i nowe zakończenie.
+- Dwa nowe potwory, Siostra i Śpiący, oraz przynęty na nie.
+- Miernik hałasu: liczy kroki, a jeśli chcesz, także twój prawdziwy głos.
+- Nowe menu z przyciskiem "Graj dalej", odświeżone postacie i potwory.
+- Noworoczne ozdoby. Wyłączysz je w ustawieniach.
 - W sieci wszyscy muszą mieć tę samą wersję gry.
 
 POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
@@ -17,22 +21,39 @@ POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
                  dopóki ktoś nie odpowie.
 6. Ewakuacja     Odkręć hydranty dla straży, znajdź ocalałych, wezwij do
                  nich żołnierzy i wsiądź do ciężarówki.
+7. Szpital       Zbierz karty chorych, weź leki, podłącz kroplówki, nastaw
+                 gramofon i zachowaj ciszę, aż wszyscy zasną.
+8. Podziemia     Zbierz skażone ubrania i zdąż na autobus przed północą.
 Zabierasz ze sobą baterie i nakrętki, a dawka maleje o połowę.
 
 EKWIPUNEK
 Magnetofon   Przynęta na Echo. Ludzki głos ściąga je nawet w pościgu.
 Budzik       Przynęta na Pełzacza. Po chwili dzwoni.
 Lustro       Przynęta na Manekina. Staje przed odbiciem i zapomina o tobie.
+Lampka       Przynęta na Siostrę. Idzie do jej światła.
+Pozytywka    Przynęta na Śpiącego. Usypia go z powrotem.
 Raca         Przez 35 sekund żaden potwór nie wejdzie w jej światło.
 Adrenalina   Przez 14 sekund biegniesz bez zmęczenia.
 Maska        Przez 60 sekund skażenie nie podnosi dawki.
-Przedmiot wybierasz klawiszami 1-6 albo Tab, a używasz klawiszem X.
+Przedmiot wybierasz klawiszami 1-8 albo Tab, a używasz klawiszem X.
 Na telefonie dotknij go w pasku u góry, a drugi raz, żeby użyć.
 
 POTWORY
-Echo      Słabo widzi, dobrze słyszy. Jest na każdym poziomie.
+Echo      Słabo widzi, dobrze słyszy.
 Pełzacz   Ślepy. Rzuca się tam, gdzie usłyszy dźwięk. Nakrętka go odciąga.
 Manekin   Rusza się tylko wtedy, gdy nikt na niego nie patrzy.
+Siostra   Idzie za światłem. Zgaś latarkę i zejdź jej z drogi.
+Śpiący    Śpi, dopóki jest cicho. Obok niego idź w kucki i nic nie mów.
+
+MIERNIK HAŁASU I MIKROFON
+Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
+i inne dźwięki postaci.
+Mikrofon jest na początku wyłączony. Włączysz go klawiszem V albo w menu:
+"Ustawienia", "Mikrofon i miernik hałasu". Wtedy potwory słyszą też twój
+prawdziwy głos. Tam ustawisz czułość i sprawdzisz poziom.
+Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie
+zapisuje i nie wysyła. Telefon przy pierwszym włączeniu zapyta o zgodę.
+Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
 
 ŚLEDZENIE PROMIENI (tylko Windows i karta NVIDIA RTX)
 Włącza się samo, jeśli karta to potrafi. Kałuże i mokre podłogi odbijają
@@ -46,6 +67,7 @@ tu wchodzisz. Pominiesz go klawiszem Esc albo przyciskiem "Pomiń". Potem jest
 w menu pod "Film: noc próby".
 Po szóstym poziomie leci film o ewakuacji, a po nim epilog w Prypeci (każdy
 pominiesz osobno). Epilog obejrzysz potem jeszcze raz z menu.
+Potem grasz dalej w szpitalu, a po ósmym poziomie leci film o północy.
 
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
@@ -68,10 +90,11 @@ E lub lewy klawisz użyj, przytrzymaj, wyjdź z szafki
 F                  latarka
 R                  wymiana baterii
 G lub Q            rzut nakrętką
-1-6 lub Tab        wybór przedmiotu
+1-8 lub Tab        wybór przedmiotu
 X                  użycie przedmiotu
 T                  umiejętność roli
 M                  minimapa: pokaż albo ukryj
+V                  mikrofon: włącz albo wyłącz
 Esc                pauza
 F1 lub `           konsola
 
