@@ -1,12 +1,12 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.2.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.2.1.
 
 NOWE W 2.1.0
 - W bazie i wszędzie poza misją bateria, nakrętki i przedmioty odnawiają się
   i nie mają limitu. Zużywają się dopiero na misji.
 - Kampania przez internet ma czterocyfrowy kod. Wejdzie tylko ten, komu host
   go poda.
-- W sieci wszyscy muszą mieć wersję 2.2.0. Zapis kampanii zostaje.
+- W sieci wszyscy muszą mieć wersję 2.2.0 lub nowszą. Zapis kampanii zostaje.
 
 NOWE W 2.0.0
 - Zamiast poziomów po kolei jest jedna długa kampania: 4 akty, 22 misje
