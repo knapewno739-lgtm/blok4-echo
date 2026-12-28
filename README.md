@@ -15,9 +15,10 @@ Od wersji 1.7.0 gra sama pokazuje w menu, że jest nowa wersja.
 
 ## Co jest w grze
 
-- Sześć poziomów, od śluzy Bloku 4 po ewakuację.
+- Sześć poziomów, od śluzy Bloku 4 po ewakuację, a na koniec epilog w szpitalu w Prypeci.
 - Trzy potwory. Każdy poluje inaczej i na każdego działa inna przynęta.
 - Gra przez internet i w sieci Wi-Fi, komputery i telefony razem.
+- Ekipa do czterech towarzyszy sterowanych przez grę (komenda `team` w konsoli).
 - Trzy role: Fizyk, Inżynier i Echo, czyli gracz sterujący potworem.
 - Śledzenie promieni na kartach NVIDIA RTX.
 
