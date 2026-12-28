@@ -15,8 +15,8 @@ Od wersji 1.7.0 gra sama pokazuje w menu, że jest nowa wersja.
 
 ## Co jest w grze
 
-- Osiem poziomów, od śluzy Bloku 4 przez ewakuację po szpital w Prypeci w noc sylwestrową 1986.
-- Pięć potworów. Każdy poluje inaczej i na każdego działa inna przynęta.
+- Dziesięć poziomów, od śluzy Bloku 4 przez ewakuację i szpital w Prypeci po opuszczone miasto i archiwum pod nim. Dwa zakończenia.
+- Sześć potworów. Każdy poluje inaczej i na każdego działa inna przynęta.
 - Miernik hałasu. Potwory słyszą kroki, a po włączeniu mikrofonu także twój prawdziwy głos.
 - Gra przez internet i w sieci Wi-Fi, komputery i telefony razem.
 - Ekipa do czterech towarzyszy sterowanych przez grę (komenda `team` w konsoli).
