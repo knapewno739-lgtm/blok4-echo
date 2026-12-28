@@ -20,7 +20,7 @@
   <a href="#prywatność">Prywatność</a>
 </p>
 
-![Korytarz Bloku 4, a w świetle latarki stoi Echo](grafika/gra.jpg)
+![Echo chwyta gracza w korytarzu Bloku 4](grafika/atak.jpg)
 
 ## Kampania
 
@@ -33,6 +33,15 @@ Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać
 | ![Sterownia w noc próby](grafika/sterownia.jpg) | ![Mapa strefy z dziennikiem](grafika/mapa.jpg) |
 | **Filmy.** Noc próby, wybuch i to, co było potem. | **Mapa strefy.** Do otwartych miejsc możesz wracać. |
 ## Co cię tam słucha
+
+| | |
+|:---:|:---:|
+| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Dwa Manekiny w bloku mieszkalnym](grafika/manekin.jpg) |
+| **Siostra** | **Manekin** |
+| ![Pełzacz na podłodze hotelu](grafika/pelzacz.jpg) | ![Sobowtór w archiwum, za nim Echo](grafika/sobowtor.jpg) |
+| **Pełzacz** | **Sobowtór** |
+
+<p align="center"><sub>Ujęcia z potworami zrobiono w grze z włączonym śledzeniem promieni (RTX).</sub></p>
 
 | Potwór | Jak poluje | Przynęta |
 |---|---|---|
