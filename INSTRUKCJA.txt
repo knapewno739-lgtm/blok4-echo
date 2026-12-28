@@ -1,34 +1,35 @@
-﻿BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 1.10.0.
+BLOK 4: ECHO
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.0.0.
 
-NOWE W 1.10.0
-- Ciąg dalszy historii: noc po sylwestrze, opuszczona Prypeć i archiwum
-  pod miastem. Razem jest dziesięć poziomów.
-- Dwa różne zakończenia. Wybierasz sam, na samym końcu.
-- Nowy potwór, Sobowtór, który idzie po śladach twoich butów, i przynęta
-  na niego: Legitymacja.
-- Ślady na śniegu i w kurzu. Kucając, nie zostawiasz ich.
+NOWE W 2.0.0
+- Zamiast poziomów po kolei jest jedna długa kampania: 4 akty, 22 misje
+  i mapa strefy, na której sam wybierasz, dokąd jechać najpierw.
+- Baza pod dworcem w Janowie: mieszkają w niej ludzie, z którymi rozmawiasz.
+- Rozmowy i scenki z wyborem odpowiedzi. Wszystkie kwestie mają polski głos.
+- Nowe wnętrza: baza, blok mieszkalny i hotel. Razem trzynaście miejsc.
+- Pięć zadań pobocznych z nagrodami na resztę gry.
+- Stary postęp i rekordy są wyzerowane. Każdy zaczyna od początku.
 - W sieci wszyscy muszą mieć tę samą wersję gry.
-POZIOMY (kolejny otwiera się po wyjściu z poprzedniego)
-1. Blok 4        Trzy bezpieczniki, agregat, taśma ze sterowni i śluza.
-2. Instytut      To samo zadanie w innym budynku.
-3. Maszynownia   Zakręć parę, spuść wodę z basenu i uciekaj przed wybuchem
-                 turbiny. Czas leci.
-4. Tunele        Ciemno, prądu nie będzie. Znajdź trzech badaczy
-                 i zaprowadź ich do schronu.
-5. Łączność      Zbierz cyfry szyfru, włącz nadajnik i utrzymaj nadawanie,
-                 dopóki ktoś nie odpowie.
-6. Ewakuacja     Odkręć hydranty dla straży, znajdź ocalałych, wezwij do
-                 nich żołnierzy i wsiądź do ciężarówki.
-7. Szpital       Zbierz karty chorych, weź leki, podłącz kroplówki, nastaw
-                 gramofon i zachowaj ciszę, aż wszyscy zasną.
-8. Podziemia     Zbierz skażone ubrania i zdąż na autobus przed północą.
-9. Miasto        Znajdź dowody, kim jesteś, idź po śladach swoich butów
-                 do kina i zejdź pod ziemię.
-10. Archiwum     Odsłuchaj taśmy numeru 317, wskaż prawdziwego człowieka
-                 wśród kopii i zdecyduj, co z ostatnią taśmą.
-Zabierasz ze sobą baterie i nakrętki, a dawka maleje o połowę.
 
+KAMPANIA
+Gra zapisuje się sama: po każdym kroku zadania i przy każdym wyjeździe.
+W menu "Graj dalej" wraca do zapisu, a "Nowa gra" kasuje go (najpierw pyta).
+Mapa strefy  Wisi przy każdym wejściu. Podejdź i naciśnij "użyj", potem
+             wybierz miejsce. Pomarańczowe czeka z zadaniem. Do miejsc już
+             otwartych możesz wracać po zapasy i zgubione rzeczy.
+Dziennik     Lista spraw i zadań pobocznych. Jest obok mapy, a w każdej
+             chwili w pauzie pod "Mapa i dziennik".
+Baza         Tu nic cię nie goni. Prycza w Sypialni zbija dawkę. Po ważnych
+             misjach ludzie mają coś nowego do powiedzenia.
+Rozmowy      Odpowiedź wybierasz klawiszami 1-4, myszą albo dotknięciem.
+             Scenkę pominiesz klawiszem Esc albo przyciskiem "Pomiń".
+Zadania      Szukaj rzeczy, o które proszą ludzie z bazy. Za komplet dostajesz
+poboczne     coś na stałe, na przykład cichsze buty.
+Zakończenia  Są dwa. Wybierasz sam, w Archiwum.
+
+MIEJSCA
+Baza, Blok 4, Instytut, Maszynownia, Osiedle, Łączność, Tunele, Hotel Polesie,
+Ewakuacja, Szpital, Podziemia, Miasto i Archiwum.
 EKWIPUNEK
 Magnetofon   Przynęta na Echo. Ludzki głos ściąga je nawet w pościgu.
 Budzik       Przynęta na Pełzacza. Po chwili dzwoni.
@@ -68,14 +69,9 @@ W "Ustawienia", "Promienie RTX" wybierasz: Pełne, Zwykłe (szybsze) albo
 Wyłączone. Na innych kartach i na telefonie tej opcji nie ma.
 
 FILM
-Przed pierwszą grą leci film (półtorej minuty): co się stało tej nocy i po co
-tu wchodzisz. Pominiesz go klawiszem Esc albo przyciskiem "Pomiń". Potem jest
-w menu pod "Film: noc próby".
-Po szóstym poziomie leci film o ewakuacji, a po nim epilog w Prypeci (każdy
-pominiesz osobno). Epilog obejrzysz potem jeszcze raz z menu.
-Potem grasz dalej w szpitalu, a po ósmym poziomie leci film o północy.
-Po dziesiątym poziomie leci jedno z dwóch zakończeń, zależnie od wyboru.
-
+Przed nową grą leci film (półtorej minuty): co się stało tej nocy. Pominiesz
+go klawiszem Esc albo przyciskiem "Pomiń". Potem jest w menu pod "Film: noc
+próby". Filmy lecą też po ewakuacji, o północy i na końcu.
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
 Jeśli Windows pokaże niebieskie okno "System Windows ochronił ten komputer":
@@ -132,7 +128,7 @@ AKTUALIZACJE
 Gdy jest nowa wersja, na dole menu pojawia się "Nowa wersja".
 Windows: gra sama pobierze plik, sprawdzi go i włączy się w nowej wersji.
 Android: otworzy się przeglądarka z plikiem do pobrania. Otwórz go i potwierdź
-instalację. Postęp w grze zostaje.
+instalację. Zapis kampanii zostaje.
 Strona gry: https://github.com/knapewno739-lgtm/blok4-echo
 
 GRA W SIECI WI-FI (2 do 4 osób, bez internetu)
@@ -144,6 +140,9 @@ GRA W SIECI WI-FI (2 do 4 osób, bez internetu)
 - Gdy Windows zapyta o zaporę, pozwól na dostęp w sieciach prywatnych.
   Bez tego inni nie dołączą do gry założonej na tym komputerze.
 - Sieć dla gości często blokuje połączenia między urządzeniami.
+- W poczekalni wybierasz kampanię hosta albo szybką ucieczkę z jednego
+  z dziesięciu miejsc. Postęp kampanii zapisuje się u hosta.
+- Echem zagrasz tylko w szybkiej ucieczce.
 - Kto padnie, może zostać podniesiony: podejdź i przytrzymaj "użyj".
   Koniec jest wtedy, gdy leżą wszyscy.
 
@@ -153,13 +152,12 @@ Fizyk         Pochłania prawie o połowę mniejszą dawkę. Odczyt pokazuje na
 Inżynier      Uruchamia, otwiera i podnosi dwa razy szybciej, ma więcej
               nakrętek. Wabik to radio, które ściąga Echo
               i Pełzacza.
-Echo (bonus)  Tylko w sieci, jedna osoba. Grasz potworem i polujesz na resztę.
+Echo (bonus)  Tylko w szybkiej ucieczce w sieci, jedna osoba. Grasz potworem i polujesz na resztę.
               Lewy przycisk myszy atakuje, Krzyk zdradza, gdzie są ludzie.
 
 KONSOLA
 Klawisz F1 lub `, na telefonie przycisk "Konsola" w menu i w pauzie.
 Wpisz "pomoc", żeby zobaczyć listę komend.
-Czas z przebiegu z komendami nie liczy się do rekordu.
 
 EKIPA (komendy w konsoli, w grze sieciowej tylko u hosta)
 team          przywołuje trzy osoby, a wpisane drugi raz odsyła je
@@ -177,3 +175,7 @@ RADY
 - Szafka chroni tylko wtedy, gdy nie widziało, jak do niej wchodzisz.
 - Gdy licznik Geigera szaleje, zawróć. Dawka się sumuje.
 - Najlepiej grać w słuchawkach.
+
+GŁOSY
+Głosy postaci są syntetyczne (program Piper), nagrane z góry. Gra niczego nie
+wysyła do internetu, żeby mówić. Głośność ustawisz w "Ustawienia", "Głosy".
