@@ -28,11 +28,10 @@ Cztery akty, 22 misje i 13 miejsc na mapie strefy. Sam wybierasz, dokąd jechać
 
 | | |
 |:---:|:---:|
-| ![Mapa strefy z dziennikiem](grafika/mapa.jpg) | ![Rozmowa z Bolcem w warsztacie](grafika/rozmowa.jpg) |
-| **Mapa strefy.** Do otwartych miejsc możesz wracać. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
-| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Manekin w bloku mieszkalnym](grafika/manekin.jpg) |
-| **Siostra** idzie za światłem. Zgaś latarkę. | **Manekin** rusza się, gdy nikt na niego nie patrzy. |
-
+| ![Echo biegnie na gracza, na ekranie mapka i mierniki](grafika/gra.jpg) | ![Rozmowa z Bolcem w warsztacie](grafika/rozmowa.jpg) |
+| **Ucieczka.** Mapka, miernik hałasu i dawka na ekranie. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
+| ![Sterownia w noc próby](grafika/sterownia.jpg) | ![Mapa strefy z dziennikiem](grafika/mapa.jpg) |
+| **Filmy.** Noc próby, wybuch i to, co było potem. | **Mapa strefy.** Do otwartych miejsc możesz wracać. |
 ## Co cię tam słucha
 
 | Potwór | Jak poluje | Przynęta |
