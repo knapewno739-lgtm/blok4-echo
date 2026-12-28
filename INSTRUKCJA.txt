@@ -1,5 +1,5 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.3.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 2.4.0.
 
 NOWE W 2.1.0
 - W bazie i wszędzie poza misją bateria, nakrętki i przedmioty odnawiają się
