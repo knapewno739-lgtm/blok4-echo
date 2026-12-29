@@ -1,5 +1,5 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.1.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.1.2.
 
 NOWE W 3.0.0
 - Dwa nowe akty, pięć lat po wybuchu: 8 misji. Ludzie wracają do Prypeci,
@@ -83,7 +83,7 @@ MIERNIK HAŁASU I MIKROFON
 Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
 i inne dźwięki postaci.
 Mikrofon jest na początku wyłączony. Włączysz go klawiszem V albo w menu:
-"Ustawienia", "Mikrofon i miernik hałasu". Wtedy potwory słyszą też twój
+"Ustawienia", "Dźwięk", "Ustaw mikrofon". Wtedy potwory słyszą też twój
 prawdziwy głos. Tam ustawisz czułość i sprawdzisz poziom.
 Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie
 zapisuje i nie wysyła. Telefon przy pierwszym włączeniu zapyta o zgodę.
@@ -92,7 +92,7 @@ Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
 ŚLEDZENIE PROMIENI (tylko Windows i karta NVIDIA RTX)
 Włącza się samo, jeśli karta to potrafi. Kałuże i mokre podłogi odbijają
 wtedy pokój, ludzi i potwory, a światło latarki odbija się od ścian.
-W "Ustawienia", "Promienie RTX" wybierasz: Pełne, Zwykłe (szybsze) albo
+W "Ustawienia", "Obraz", "Promienie RTX" wybierasz: Pełne, Zwykłe (szybsze) albo
 Wyłączone. Na innych kartach i na telefonie tej opcji nie ma.
 
 FILM
@@ -218,4 +218,4 @@ RADY
 
 GŁOSY
 Głosy postaci są syntetyczne (program Piper), nagrane z góry. Gra niczego nie
-wysyła do internetu, żeby mówić. Głośność ustawisz w "Ustawienia", "Głosy".
+wysyła do internetu, żeby mówić. Głośność ustawisz w "Ustawienia", "Dźwięk", "Głosy".
