@@ -1,5 +1,16 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.1.2.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.2.0.
+
+NOWE W 3.2.0
+- Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, szukasz
+  źródła dźwięku, śledzisz kogoś, kto się ogląda, zastawiasz drzwi, łamiesz
+  szyfr. Zbieranie kilku rzeczy zostało tylko w czterech misjach.
+- Wszystkie potwory i wszyscy ludzie mają nowy wygląd. Ty też.
+- Nowe straszenie: 17 zdarzeń, które przychodzą, kiedy się ich nie spodziewasz.
+- Odnowione pokoje, nowe menu główne i nowa ikona.
+- Lepsze śledzenie promieni: miękkie cienie, lustra i smugi światła w kurzu.
+- Zapis z wersji 3.1.2 działa dalej.
+- W sieci wszyscy muszą mieć wersję 3.2.0.
 
 NOWE W 3.0.0
 - Dwa nowe akty, pięć lat po wybuchu: 8 misji. Ludzie wracają do Prypeci,
@@ -90,10 +101,11 @@ zapisuje i nie wysyła. Telefon przy pierwszym włączeniu zapyta o zgodę.
 Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
 
 ŚLEDZENIE PROMIENI (tylko Windows i karta NVIDIA RTX)
-Włącza się samo, jeśli karta to potrafi. Kałuże i mokre podłogi odbijają
-wtedy pokój, ludzi i potwory, a światło latarki odbija się od ścian.
-W "Ustawienia", "Obraz", "Promienie RTX" wybierasz: Pełne, Zwykłe (szybsze) albo
-Wyłączone. Na innych kartach i na telefonie tej opcji nie ma.
+Włącza się samo, jeśli karta to potrafi. Kałuże, mokre podłogi i lustra
+odbijają wtedy pokój, ludzi i potwory, cienie są miękkie, a światło latarki
+odbija się od ścian. W "Ustawienia", "Obraz", "Promienie RTX" wybierasz:
+Szybkie, Pełne, Najwyższe albo Wyłączone. Najwyższe są dla mocnych kart.
+Na innych kartach i na telefonie tej opcji nie ma.
 
 FILM
 Przed nową grą leci film (półtorej minuty): co się stało tej nocy. Pominiesz

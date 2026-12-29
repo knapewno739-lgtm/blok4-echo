@@ -26,6 +26,8 @@
 
 Sześć aktów, 30 misji i 16 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Dwa razy decydujesz, jak to się skończy.
 
+Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, łamiesz szyfr, śledzisz kogoś, kto się ogląda, albo zastawiasz drzwi.
+
 | | |
 |:---:|:---:|
 | ![Echo biegnie na gracza, na ekranie mapka i mierniki](grafika/gra.jpg) | ![Rozmowa z Bolcem w warsztacie](grafika/rozmowa.jpg) |
@@ -43,7 +45,7 @@ Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się świa
 
 | | |
 |:---:|:---:|
-| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Dwa Manekiny w bloku mieszkalnym](grafika/manekin.jpg) |
+| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Manekin w korytarzu osiedla](grafika/manekin.jpg) |
 | **Siostra** | **Manekin** |
 | ![Pełzacz na podłodze hotelu](grafika/pelzacz.jpg) | ![Sobowtór w archiwum, za nim Echo](grafika/sobowtor.jpg) |
 | **Pełzacz** | **Sobowtór** |
