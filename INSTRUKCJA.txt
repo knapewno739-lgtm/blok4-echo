@@ -1,5 +1,14 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.2.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.3.0.
+
+NOWE W 3.3.0
+- Rozmowa głosowa na żywo w grze z innymi: z przyciskiem albo cały czas.
+  Blisko głos dobiega z postaci, z daleka przez krótkofalówkę.
+- Nowy ekwipunek z prawdziwymi obrazkami przedmiotów i plecak pod klawiszem I.
+- Nowy miernik hałasu i ekran mikrofonu.
+- Nowe dźwięki: kroki, drzwi, przedmioty, potwory i otoczenie.
+- Zapis z wersji 3.2.0 działa dalej.
+- W sieci wszyscy muszą mieć wersję 3.3.0.
 
 NOWE W 3.2.0
 - Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, szukasz
@@ -90,15 +99,31 @@ Piołun    Po ciemku widzi tylko z bliska. Latarkę widzi z daleka i przy niej
           przyspiesza, więc ją zgaś.
 Likwidator  Widzi tylko to, co się rusza. Zastygnij, a po chwili odejdzie.
 
-MIERNIK HAŁASU I MIKROFON
+MIERNIK HAŁASU, MIKROFON I ROZMOWA
 Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
 i inne dźwięki postaci.
-Mikrofon jest na początku wyłączony. Włączysz go klawiszem V albo w menu:
-"Ustawienia", "Dźwięk", "Ustaw mikrofon". Wtedy potwory słyszą też twój
-prawdziwy głos. Tam ustawisz czułość i sprawdzisz poziom.
-Gra sprawdza tylko, jak głośno jest w danej chwili. Niczego nie nagrywa, nie
-zapisuje i nie wysyła. Telefon przy pierwszym włączeniu zapyta o zgodę.
-Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
+Mikrofon jest na początku wyłączony. Wszystko ustawisz w menu: "Ustawienia",
+"Dźwięk", "Mikrofon i rozmowa". Telefon przy pierwszym włączeniu zapyta
+o zgodę. Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
+- "Potwory słyszą mój głos" (klawisz V): twój krzyk działa jak głośny krok.
+- "Rozmowa z graczami": rozmowa na żywo w grze z innymi.
+    Wyłączona   nie słyszysz innych, a oni ciebie
+    Słucham     słyszysz innych, twój głos nie wychodzi (tak jest na początku)
+    Przycisk    mówisz, gdy trzymasz B, a na telefonie po dotknięciu przycisku
+                z mikrofonem
+    Zawsze      głos wychodzi sam, gdy się odezwiesz; B wycisza cię na chwilę
+  Na telefonie dotknięcie włącza mówienie, a drugie je wyłącza. Możesz też
+  przytrzymać przycisk: wtedy mówisz, dopóki palec na nim leży. Przycisk
+  działa również, gdy leżysz i czekasz na pomoc.
+  Tryb zmienisz też w poczekalni, przyciskiem "Rozmowa" na dole. Telefon
+  w trybie "Przycisk" ma tam obok drugi przycisk: "Mów" (trzymaj go).
+- Blisko głos dobiega z postaci. Z daleka i zza ściany słychać go przez
+  krótkofalówkę. Echo krótkofalówki nie ma, więc słyszy i mówi tylko z bliska.
+- Jeśli włączysz jedno i drugie, rozmowa też ściąga potwory.
+- Każdego gracza możesz wyciszyć w poczekalni albo na ekranie mikrofonu.
+Głos słyszą tylko gracze w twojej grze. Idzie przez urządzenie hosta, bez
+szyfrowania, i nigdzie nie jest zapisywany. Do szybkiej ucieczki w internecie
+może wejść ktoś obcy, więc wtedy lepiej wybierz "Przycisk".
 
 ŚLEDZENIE PROMIENI (tylko Windows i karta NVIDIA RTX)
 Włącza się samo, jeśli karta to potrafi. Kałuże, mokre podłogi i lustra
@@ -136,9 +161,11 @@ R                  wymiana baterii
 G lub Q            rzut nakrętką
 1-9 lub Tab        wybór przedmiotu
 X                  użycie przedmiotu
+I                  plecak: wszystkie przedmioty i co robią
 T                  umiejętność roli
 M                  minimapa: pokaż albo ukryj
-V                  mikrofon: włącz albo wyłącz
+V                  potwory słyszą twój głos: włącz albo wyłącz
+B                  rozmowa z graczami (przytrzymaj)
 Esc                pauza
 F1 lub `           konsola
 
