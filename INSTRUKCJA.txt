@@ -1,5 +1,17 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.3.0.
+Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.3.1.
+
+NOWE W 3.3.1
+- Rozmowa głosowa ma dużo mniejsze opóźnienie i nie rwie się, gdy łącze na
+  chwilę osłabnie.
+- Telefon: dużo mniej cichych trzasków, także przy włączonym mikrofonie.
+- Telefon: przyciski klikają od razu po dotknięciu, a rzut, plecak, kartki
+  i maska słychać szybciej.
+- Telefon: przytrzymanie palca nie przełącza już latarki i kucania z powrotem
+  i nie przerywa trzymania "użyj".
+- Bez trzasku przy chowaniu się do szafki i przy chodzeniu między pokojami.
+- Zapis z wersji 3.3.0 działa dalej.
+- W sieci wszyscy muszą mieć wersję 3.3.1.
 
 NOWE W 3.3.0
 - Rozmowa głosowa na żywo w grze z innymi: z przyciskiem albo cały czas.
@@ -8,7 +20,6 @@ NOWE W 3.3.0
 - Nowy miernik hałasu i ekran mikrofonu.
 - Nowe dźwięki: kroki, drzwi, przedmioty, potwory i otoczenie.
 - Zapis z wersji 3.2.0 działa dalej.
-- W sieci wszyscy muszą mieć wersję 3.3.0.
 
 NOWE W 3.2.0
 - Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, szukasz
@@ -104,7 +115,8 @@ Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
 i inne dźwięki postaci.
 Mikrofon jest na początku wyłączony. Wszystko ustawisz w menu: "Ustawienia",
 "Dźwięk", "Mikrofon i rozmowa". Telefon przy pierwszym włączeniu zapyta
-o zgodę. Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę.
+o zgodę. Graj w słuchawkach, bo inaczej mikrofon usłyszy samą grę. Najlepsze są
+na kablu: słuchawki Bluetooth same opóźniają dźwięk i gra tego nie zmieni.
 - "Potwory słyszą mój głos" (klawisz V): twój krzyk działa jak głośny krok.
 - "Rozmowa z graczami": rozmowa na żywo w grze z innymi.
     Wyłączona   nie słyszysz innych, a oni ciebie
