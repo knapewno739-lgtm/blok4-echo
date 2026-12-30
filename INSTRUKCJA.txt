@@ -1,5 +1,24 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986. Wersja 3.3.1.
+Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.0.0.
+
+NOWE W 4.0.0
+- Nowa historia po głównym wątku: Warszawa, jesień 2016. Polski badacz,
+  dr Marek Zieliński, słyszy w wiadomościach, że nad Blok 4 nasuną wielką
+  Arkę. Zostało kilka dni, żeby odnaleźć brata. Dwa nowe akty, 9 misji
+  i nowe zakończenia.
+- Nowe miejsca: Warszawa, baza ekipy, Blok 4 po trzydziestu latach, zarośnięta
+  Prypeć i wnętrze Arki.
+- Trzy nowe filmy, w tym przelot nad Warszawą.
+- Cztery nowe potwory: Popielny, Sfora, Suwnicowy i Chór. Spotkasz je też
+  w starszych misjach.
+- Stare potwory mają nowy wygląd i nowe ruchy.
+- Elektrownia odtworzona na podstawie archiwalnych zdjęć: sterownia
+  z pulpitem reaktora i pozostałe pomieszczenia.
+- Wszystkie pojazdy wyglądają inaczej.
+- Lepsze tekstury i lepsze śledzenie promieni.
+- W menu nie ma już epilogu i filmu "Noc próby". Filmy lecą tylko w grze.
+- Skończona kampania rusza dalej z tego samego zapisu.
+- W sieci wszyscy muszą mieć wersję 4.0.0.
 
 NOWE W 3.3.1
 - Rozmowa głosowa ma dużo mniejsze opóźnienie i nie rwie się, gdy łącze na
@@ -75,7 +94,7 @@ Sprzęt       Gdy wyjmiesz go z szafy w bazie, poza misją nie ma limitu
              (znak nieskończoności na ekranie). Na każdą misję jedziesz
              z pełnymi kieszeniami, ale tam wszystko się zużywa. Oblężenie
              bazy też jest misją.
-Zakończenia  Wybierasz sam: raz w Archiwum i drugi raz w Sarkofagu.
+Zakończenia  Wybierasz sam: w Archiwum, w Sarkofagu i pod Arką.
 Polowanie    Zapal reflektor, odejdź od niego i czekaj. Świeci 45 sekund.
              Gdy potwór wejdzie w światło, strzela oddział. Nie stój wtedy
              na linii strzału.
@@ -83,15 +102,17 @@ Polowanie    Zapal reflektor, odejdź od niego i czekaj. Świeci 45 sekund.
 MIEJSCA
 Baza, Blok 4, Instytut, Maszynownia, Osiedle, Łączność, Tunele, Hotel Polesie,
 Ewakuacja, Szpital, Podziemia, Miasto i Archiwum. Pięć lat później także
-Prypeć, Szkoła nr 3 i Sarkofag.
+Prypeć, Szkoła nr 3 i Sarkofag. W 2016 roku Warszawa, baza ekipy, Blok 4,
+Miasto drzew i Arka.
 
 EKWIPUNEK
-Magnetofon   Przynęta na Echo. Ludzki głos ściąga je nawet w pościgu.
-Budzik       Przynęta na Pełzacza i Likwidatora. Po chwili dzwoni.
+Magnetofon   Przynęta na Echo i Chór. Ludzki głos ściąga je nawet w pościgu.
+Budzik       Przynęta na Pełzacza, Likwidatora i Suwnicowego. Po chwili dzwoni.
 Lustro       Przynęta na Manekina. Staje przed odbiciem i zapomina o tobie.
-Lampka       Przynęta na Siostrę i Piołuna. Idą do jej światła.
+Lampka       Przynęta na Siostrę, Piołuna i Popielnego. Idą do jej światła.
 Pozytywka    Przynęta na Śpiącego. Usypia go z powrotem.
-Legitymacja  Przynęta na Sobowtóra. Staje i ogląda swoje zdjęcie.
+Legitymacja  Przynęta na Sobowtóra i Sforę. On ogląda swoje zdjęcie, a psy
+             obwąchują obcy zapach.
 Raca         Przez 35 sekund żaden potwór nie wejdzie w jej światło.
 Adrenalina   Przez 14 sekund biegniesz bez zmęczenia.
 Maska        Przez 60 sekund skażenie nie podnosi dawki.
@@ -109,6 +130,15 @@ Sobowtór  Idzie po śladach twoich butów. W kucki ich nie zostawiasz. Latarki
 Piołun    Po ciemku widzi tylko z bliska. Latarkę widzi z daleka i przy niej
           przyspiesza, więc ją zgaś.
 Likwidator  Widzi tylko to, co się rusza. Zastygnij, a po chwili odejdzie.
+Popielny  Czuje ciepło. Rozgrzewa cię bieg i zapalona latarka, a chłodzi
+          bezruch i kucanie. Zdradzają go żarzące się ślady.
+Sfora     Psy krążą i nabierają odwagi, gdy uciekasz i odwracasz się plecami.
+          Świeć najbliższemu prosto w oczy, a ucieknie. Do szafki nie wejdą,
+          ale ich szczekanie ściąga resztę.
+Suwnicowy  Wisi pod sufitem wysokich sal i spada na tego, kto przystanie pod
+          nim. Gdy zaskrzypi łańcuch, odskocz. Nie znosi latarki w twarz.
+Chór      Powolny i prawie ślepy, ale słyszy każdy krok. Idź w kucki. Kule go
+          nie zatrzymują.
 
 MIERNIK HAŁASU, MIKROFON I ROZMOWA
 Miernik na ekranie pokazuje, jak daleko cię słychać. Zawsze liczy kroki
@@ -146,9 +176,8 @@ Na innych kartach i na telefonie tej opcji nie ma.
 
 FILM
 Przed nową grą leci film (półtorej minuty): co się stało tej nocy. Pominiesz
-go klawiszem Esc albo przyciskiem "Pomiń". Potem jest w menu pod "Film: noc
-próby". Filmy lecą też po ewakuacji, o północy, pięć lat później
-i na końcu.
+go klawiszem Esc albo przyciskiem "Pomiń". Filmy lecą też po ewakuacji,
+o północy, pięć lat później, nad Warszawą, przy nasuwaniu Arki i na końcu.
 
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.

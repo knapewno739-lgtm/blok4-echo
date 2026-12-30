@@ -24,7 +24,7 @@
 
 ## Kampania
 
-Sześć aktów, 30 misji i 16 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Dwa razy decydujesz, jak to się skończy.
+Osiem aktów, 39 misji i 21 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Trzy razy decydujesz, jak to się skończy.
 
 Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, łamiesz szyfr, śledzisz kogoś, kto się ogląda, albo zastawiasz drzwi.
 
@@ -41,6 +41,14 @@ Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się świa
 
 ![Oddział Zielnik na punkcie kontrolnym w Prypeci](grafika/oddzial.jpg)
 
+### Trzydzieści lat później
+
+Jest listopad 2016. Doktor Marek Zieliński, badacz z Warszawy, widzi w wiadomościach, że nad zniszczony blok nasuwają stalową Arkę. W tle relacji ktoś czyta listę obecności. Ostatnie nazwisko należy do jego brata.
+
+![Przelot nad Warszawą](grafika/warszawa.jpg)
+
+![Hala pod Arką nad zniszczonym blokiem](grafika/arka.jpg)
+
 ## Co cię tam słucha
 
 | | |
@@ -51,6 +59,10 @@ Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się świa
 | **Pełzacz** | **Sobowtór** |
 | ![Piołun na korytarzu w Prypeci](grafika/piolun.jpg) | ![Likwidator w sarkofagu](grafika/likwidator.jpg) |
 | **Piołun** | **Likwidator** |
+| ![Popielny na korytarzu Bloku 4](grafika/popielny.jpg) | ![Chór, sześć osób w jednym ciele](grafika/chor.jpg) |
+| **Popielny** | **Chór** |
+| ![Pies ze Sfory w Prypeci](grafika/sfora.jpg) | ![Suwnicowy wisi pod sufitem](grafika/suwnicowy.jpg) |
+| **Sfora** | **Suwnicowy** |
 
 <p align="center"><sub>Ujęcia z potworami zrobiono w grze z włączonym śledzeniem promieni (RTX).</sub></p>
 
@@ -64,6 +76,10 @@ Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się świa
 | **Sobowtór** | idzie po śladach twoich butów | legitymacja |
 | **Piołun** | widzi z daleka twoją latarkę | lampka |
 | **Likwidator** | widzi tylko to, co się rusza | budzik |
+| **Popielny** | czuje ciepło: bieg i zapaloną latarkę | lampka |
+| **Sfora** | psy okrążają cię w ciemności, mocne światło je płoszy | legitymacja |
+| **Suwnicowy** | wisi pod stropem i opada na tego, kto stoi za długo | budzik |
+| **Chór** | powolny, świetnie słyszy i mówi cudzymi głosami | magnetofon |
 
 Miernik na ekranie pokazuje, jak daleko cię słychać. Możesz pozwolić, żeby potwory słyszały też twój prawdziwy głos z mikrofonu.
 
