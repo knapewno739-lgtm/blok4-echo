@@ -26,14 +26,16 @@
 
 Osiem aktów, 39 misji i 21 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Trzy razy decydujesz, jak to się skończy.
 
-Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, łamiesz szyfr, śledzisz kogoś, kto się ogląda, albo zastawiasz drzwi.
+Na miejsce jedziesz sam, za kierownicą łazika: zimową nocą przez las, wiosną przez opuszczone miasto, w 2016 roku z Warszawy do strefy. Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, łamiesz szyfr, śledzisz kogoś, kto się ogląda, albo zastawiasz drzwi.
 
 | | |
 |:---:|:---:|
 | ![Echo biegnie na gracza, na ekranie mapka i mierniki](grafika/gra.jpg) | ![Rozmowa z Bolcem w warsztacie](grafika/rozmowa.jpg) |
-| **Ucieczka.** Mapka, miernik hałasu i dawka na ekranie. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
+| **Ucieczka.** Zadanie, mapka i miernik hałasu zawsze na ekranie. | **Rozmowy z polskimi głosami.** Odpowiedzi wybierasz sam. |
 | ![Sterownia w noc próby](grafika/sterownia.jpg) | ![Mapa strefy z dziennikiem](grafika/mapa.jpg) |
 | **Filmy.** Noc próby, wybuch i to, co było potem. | **Mapa strefy.** Do otwartych miejsc możesz wracać. |
+
+![Za kierownicą łazika, noc i śnieg na drodze do bazy](grafika/jazda.jpg)
 
 ### Pięć lat później
 
@@ -53,9 +55,9 @@ Jest listopad 2016. Doktor Marek Zieliński, badacz z Warszawy, widzi w wiadomo�
 
 | | |
 |:---:|:---:|
-| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Manekin w korytarzu osiedla](grafika/manekin.jpg) |
+| ![Siostra w korytarzu szpitala](grafika/szpital.jpg) | ![Manekin w korytarzu instytutu](grafika/manekin.jpg) |
 | **Siostra** | **Manekin** |
-| ![Pełzacz na podłodze hotelu](grafika/pelzacz.jpg) | ![Sobowtór w archiwum, za nim Echo](grafika/sobowtor.jpg) |
+| ![Pełzacz na podłodze hotelu](grafika/pelzacz.jpg) | ![Sobowtór w korytarzu instytutu](grafika/sobowtor.jpg) |
 | **Pełzacz** | **Sobowtór** |
 | ![Piołun na korytarzu w Prypeci](grafika/piolun.jpg) | ![Likwidator w sarkofagu](grafika/likwidator.jpg) |
 | **Piołun** | **Likwidator** |
@@ -93,6 +95,10 @@ Miernik na ekranie pokazuje, jak daleko cię słychać. Możesz pozwolić, żeby
 - **Ekipa sterowana przez grę:** do czterech towarzyszy, komenda `team` w konsoli.
 
 Wszyscy muszą mieć tę samą wersję gry.
+
+## Na żywo
+
+**Tryb streamera** jest dla tych, którzy nadają grę. Włączasz go ikoną w menu albo klawiszem F9. Ukrywa nazwy graczy, adresy, kod gry, wiadomości od innych i zbędne napisy, a sama gra wygląda tak samo.
 
 ## Instalacja
 

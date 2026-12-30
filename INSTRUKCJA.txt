@@ -1,5 +1,30 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.0.0.
+Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.2.0.
+
+NOWE W 4.2.0
+- Tryb streamera. Gdy nadajesz grę na żywo, ukrywa nazwy graczy, adresy,
+  kod gry i zbędne napisy. Włączysz go ikoną w menu albo klawiszem F9.
+- Bieżące zadanie widać cały czas, a romb na ekranie i na mapie prowadzi
+  do celu.
+- Nowa minimapa: okrągły kompas z planem pokoi, zasięgiem wzroku i nazwą
+  miejsca.
+- Nowe ręce. Latarkę trzymasz wysoko przy barku, a każdy przedmiot ma własny
+  chwyt i własny ruch użycia.
+- Nowe ruchy ludzi, partnerów i potworów: stopy się nie ślizgają, każdy stoi
+  i gestykuluje inaczej, a potwór zdradza chwilę, w której cię zauważył.
+- Lepsze śledzenie promieni w całej grze.
+- W sieci wszyscy muszą mieć wersję 4.2.0.
+
+NOWE W 4.1.0
+- Jeździsz autem. Zamiast patrzeć na ekran ładowania, wsiadasz do łazika
+  i sam jedziesz na następne miejsce. W środku działają zegary, lusterka,
+  wycieraczki i radio. W sieci prowadzi host, reszta siedzi obok.
+- Warszawa z lotu ptaka zbudowana od nowa. Widok miasta zależy teraz od
+  ustawienia jakości: im wyższe, tym więcej świateł, aut, odbić i domów.
+- Mniej potworów naraz: zwykle jeden albo dwa. Dwa różne nie gonią razem
+  tej samej osoby, a po udanej ucieczce masz chwilę spokoju. Na najwyższym
+  poziomie trudności dalej jest ciężko.
+- Nowa ikona gry.
 
 NOWE W 4.0.0
 - Nowa historia po głównym wątku: Warszawa, jesień 2016. Polski badacz,
@@ -18,7 +43,6 @@ NOWE W 4.0.0
 - Lepsze tekstury i lepsze śledzenie promieni.
 - W menu nie ma już epilogu i filmu "Noc próby". Filmy lecą tylko w grze.
 - Skończona kampania rusza dalej z tego samego zapisu.
-- W sieci wszyscy muszą mieć wersję 4.0.0.
 
 NOWE W 3.3.1
 - Rozmowa głosowa ma dużo mniejsze opóźnienie i nie rwie się, gdy łącze na
@@ -104,6 +128,22 @@ Baza, Blok 4, Instytut, Maszynownia, Osiedle, Łączność, Tunele, Hotel Polesi
 Ewakuacja, Szpital, Podziemia, Miasto i Archiwum. Pięć lat później także
 Prypeć, Szkoła nr 3 i Sarkofag. W 2016 roku Warszawa, baza ekipy, Blok 4,
 Miasto drzew i Arka.
+
+JAZDA AUTEM
+Gdy wybierzesz miejsce na mapie, siadasz za kierownicą i jedziesz tam sam.
+Tak samo między poziomami szybkiej ucieczki. Droga trwa około półtorej minuty.
+W, S            gaz, hamulec i wsteczny
+A, D            skręt
+Spacja          hamulec ręczny
+Mysz            rozglądanie się
+F, H, R         światła, klakson, radio
+E (przytrzymaj) pominięcie jazdy
+Na padzie jedziesz spustami i lewą gałką, a na telefonie przyciskami na
+ekranie. Zatrzymaj się przy pachołkach. Auto, które utknie albo zgubi drogę,
+samo na nią wraca. Na drodze nikt cię nie zabije.
+W sieci prowadzi host, a reszta siedzi obok i rozmawia. Pominąć jazdę może
+tylko host, pasażer może o to poprosić.
+Jazdę skrócisz albo wyłączysz w "Ustawienia", "Rozgrywka".
 
 EKWIPUNEK
 Magnetofon   Przynęta na Echo i Chór. Ludzki głos ściąga je nawet w pościgu.
@@ -207,6 +247,7 @@ T                  umiejętność roli
 M                  minimapa: pokaż albo ukryj
 V                  potwory słyszą twój głos: włącz albo wyłącz
 B                  rozmowa z graczami (przytrzymaj)
+F9                 tryb streamera
 Esc                pauza
 F1 lub `           konsola
 
@@ -215,10 +256,26 @@ Lewa strona ekranu   drążek ruchu (wypchnij daleko w przód, aby biec)
 Prawa strona ekranu  przeciągaj, aby się rozglądać
 Przyciski            użyj, latarka, kucanie, bieg, rzut, bateria, umiejętność
 
-MINIMAPA
-Strzałka to ty, kropki to pozostali gracze w kolorach swoich ról, a krzyżyk
-to ktoś, kto leży. Potworów na niej nie ma. Kto gra Echem, nie widzi na niej
-ludzi. Wyłączysz ją w ustawieniach.
+ZADANIE I MINIMAPA
+Treść bieżącego zadania stoi na ekranie przez całą grę. Romb pokazuje, gdzie
+jest cel i ile do niego metrów. Gdy celu nie widać, przy rombie jest strzałka
+w jego stronę. Zagadek romb nie rozwiązuje: prowadzi tylko tam, gdzie trzeba
+szukać. Wyłączysz go w "Ustawienia", "Rozgrywka", "Znacznik zadania".
+Na minimapie strzałka to ty, jasny stożek to pole widzenia, romb to cel,
+kropki to pozostali gracze w kolorach swoich ról, a krzyżyk to ktoś, kto leży.
+Litera N wskazuje północ. Potworów na niej nie ma. Kto gra Echem, nie widzi
+na niej ludzi. Wyłączysz ją w ustawieniach.
+
+TRYB STREAMERA
+Dla osób, które pokazują grę na żywo. Włączysz go ikoną w prawym górnym rogu
+menu i pauzy, klawiszem F9 albo w "Ustawienia", "Obraz".
+- Zamiast nazw graczy widać "Badacz 1", "Badacz 2" i tak dalej.
+- Adresy, kod kampanii, nazwa mikrofonu i wiadomości innych są zakryte. Kod
+  dalej skopiujesz przyciskiem, a przytrzymanie "Pokaż" odkrywa go na chwilę.
+- Znika to, co widzom niepotrzebne: wersja gry, drobne opisy i podpowiedzi
+  klawiszy, które już znasz.
+Tryb ukrywa tylko to, co rysuje gra. Głosów innych graczy ani powiadomień
+systemu nie zakryje.
 
 GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
 1. Jedna osoba: "Gra z innymi", potem pod "Załóż grę" wybiera "Internet".
