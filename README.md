@@ -24,7 +24,7 @@
 
 ## Kampania
 
-Osiem aktów, 39 misji i 21 miejsc na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Trzy razy decydujesz, jak to się skończy.
+Osiem aktów, 40 misji i 22 miejsca na mapie strefy. Sam wybierasz, dokąd jechać najpierw, a gra zapisuje się po każdym kroku. Trzy razy decydujesz, jak to się skończy.
 
 Na miejsce jedziesz sam, za kierownicą łazika: zimową nocą przez las, wiosną przez opuszczone miasto, w 2016 roku z Warszawy do strefy. Każda misja ma własne zadanie: nosisz skrzynie, stroisz radio, łamiesz szyfr, śledzisz kogoś, kto się ogląda, albo zastawiasz drzwi.
 
@@ -51,9 +51,22 @@ Kwadrans po tobie pod szlaban podjeżdża granatowe coupe. Kierowca przedstawia 
 
 ![Granatowy Nokturn stoi za szlabanem, a kierowca właśnie z niego wysiadł](grafika/nokturn.jpg)
 
+Zostawia po sobie telefon, którego nie ma jeszcze w żadnym sklepie. Działają w nim wiadomości, rozmowy i mapy, a kontaktów przybywa razem z historią. Kiedy po wszystkim zadzwoni on sam, umówi się z tobą za garażami starej zajezdni.
+
+| | |
+|:---:|:---:|
+| ![Telefon w dłoni, na ekranie wiadomości](grafika/telefon.jpg) | ![Garaże starej zajezdni o świcie](grafika/zajezdnia.jpg) |
+| **Echofon.** Ludzie ze Strefy piszą w trakcie kampanii, a ty możesz do nich zadzwonić. | **Za garażem.** Na spotkanie nikt nie przyszedł. |
+
 ![Przelot nad Warszawą](grafika/warszawa.jpg)
 
 ![Hala pod Arką nad zniszczonym blokiem](grafika/arka.jpg)
+
+## Profil i osiągnięcia
+
+Każdy gracz ma profil: łączny czas w grze, ukończone kampanie, przejechaną drogę i odznaki. Za każdą misję jest inna, a osiem dodatkowych trzeba sobie wypracować. Profil znajomego też możesz obejrzeć.
+
+![Profil gracza z odznakami za misje](grafika/profil.jpg)
 
 ## Co cię tam słucha
 
@@ -117,7 +130,7 @@ O nowej wersji gra powie sama, na dole menu.
 
 - **Mikrofon** jest domyślnie wyłączony. Są dwie osobne zgody. "Potwory słyszą mój głos" sprawdza tylko, jak głośno jest w danej chwili, i niczego nie wysyła. "Rozmowa z graczami" wysyła twój głos na żywo do graczy w tej samej grze, przez urządzenie hosta i bez szyfrowania. Gra nigdzie go nie zapisuje.
 - **Gra przez internet.** Na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom, liczba graczy i informacja, że gra jest na kod. Widzi to każdy, kto ma tę samą wersję, ale samego kodu tam nie ma. Adresy do połączenia są zaszyfrowane, a rozgrywka idzie bezpośrednio między graczami. Internet wyłączysz w ustawieniach.
-- **Znajomi.** Zaproszenia i to, co robisz w grze, idą przez te same publiczne serwery, ale zaszyfrowane. Odczytają je tylko osoby, które przyjmiesz. Wybierasz, czy widzą wszystko, tylko to, że grasz, czy nic.
+- **Znajomi.** Zaproszenia i to, co robisz w grze, idą przez te same publiczne serwery, ale zaszyfrowane. Odczytają je tylko osoby, które przyjmiesz. Wybierasz, czy widzą wszystko, tylko to, że grasz, czy nic. Twój profil widzą znajomi i gracze w poczekalni, gdy wybierzesz „Wszystko”.
 
 ---
 

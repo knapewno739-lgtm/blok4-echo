@@ -1,5 +1,18 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.3.0.
+Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.4.0.
+
+NOWE W 4.4.0
+- Profil. W menu głównym widzisz łączny czas w grze, ile razy ukończono
+  kampanię, i swoje osiągnięcia. Za każdą misję jest osobna odznaka.
+  Misje zrobione wcześniej są już zaliczone.
+- Telefon. W 2016 roku Marek dostaje aparat, którego nie ma jeszcze w żadnym
+  sklepie. Działają w nim wiadomości, rozmowy i mapy.
+- Nowe zakończenie kampanii: misja "Za garażem", powrót do bazy za
+  kierownicą Nokturna i napisy końcowe. Kto skończył już kampanię, zastanie
+  w bazie dzwoniący telefon i dogra ją z tego samego zapisu.
+- Nowe miejsce: stara zajezdnia.
+- Na telefonie latarka nie zostawia już pasów na dalszych ścianach.
+- W sieci wszyscy muszą mieć wersję 4.4.0.
 
 NOWE W 4.3.0
 - Znajomi. Każdy ma stały tag po znaku #, który nigdy się nie zmienia.
@@ -137,6 +150,7 @@ Sprzęt       Gdy wyjmiesz go z szafy w bazie, poza misją nie ma limitu
              z pełnymi kieszeniami, ale tam wszystko się zużywa. Oblężenie
              bazy też jest misją.
 Zakończenia  Wybierasz sam: w Archiwum, w Sarkofagu i pod Arką.
+             Kampania kończy się po misji "Za garażem".
 Polowanie    Zapal reflektor, odejdź od niego i czekaj. Świeci 45 sekund.
              Gdy potwór wejdzie w światło, strzela oddział. Nie stój wtedy
              na linii strzału.
@@ -145,7 +159,7 @@ MIEJSCA
 Baza, Blok 4, Instytut, Maszynownia, Osiedle, Łączność, Tunele, Hotel Polesie,
 Ewakuacja, Szpital, Podziemia, Miasto i Archiwum. Pięć lat później także
 Prypeć, Szkoła nr 3 i Sarkofag. W 2016 roku Warszawa, baza ekipy, Blok 4,
-Miasto drzew i Arka.
+Miasto drzew, Arka i stara zajezdnia.
 
 JAZDA AUTEM
 Gdy wybierzesz miejsce na mapie, siadasz za kierownicą i jedziesz tam sam.
@@ -162,6 +176,33 @@ samo na nią wraca. Na drodze nikt cię nie zabije.
 W sieci prowadzi host, a reszta siedzi obok i rozmawia. Pominąć jazdę może
 tylko host, pasażer może o to poprosić.
 Jazdę skrócisz albo wyłączysz w "Ustawienia", "Rozgrywka".
+Po ostatniej misji wracasz do bazy Nokturnem. Prowadzi się go tak samo, tylko
+biegi zmienia sam, a ekran na desce pokazuje mapę i czas dojazdu. Na tej
+drodze nic nie czyha.
+
+TELEFON (tylko kampania w 2016 roku)
+Echofon 18 Max leży na fotelu auta Halickiego w misji "Szlaban". Kto ma tę
+misję za sobą, znajdzie go od razu w kieszeni.
+Wyjmujesz i chowasz go klawiszem K, krzyżakiem w dół na padzie albo
+przyciskiem z telefonem na ekranie dotykowym. Można z nim wolno chodzić. Gdy
+potwór rusza na ciebie i jest blisko, telefon sam wraca do kieszeni.
+Wiadomości   Ludzie ze Strefy piszą w trakcie kampanii. Na część wiadomości
+             odpiszesz gotową odpowiedzią.
+Telefon      Kontakty przybywają razem z fabułą. Możesz do nich dzwonić albo
+             wybrać numer na klawiaturze. Dzwoniący telefon odbierasz
+             klawiszem "użyj" albo na jego ekranie.
+Mapy         "Tutaj" to plan miejsca, w którym jesteś, a "Strefa" cała okolica.
+W sieci każdy przegląda telefon sam, ale wiadomości i odpowiedzi są wspólne.
+
+PROFIL
+Przycisk "Profil" jest w menu głównym. Pokazuje łączny czas w grze, ukończone
+kampanie, wykonane misje, śmierci, przejechaną drogę i notatki, a obok
+osiągnięcia: jedno za każdą misję i osiem dodatkowych.
+- Czas leci tylko wtedy, gdy naprawdę grasz. W menu i w pauzie stoi.
+- Nowa kampania nie kasuje profilu.
+- W sieci każdy ma swój profil, a misja zalicza się temu, kto grał człowiekiem.
+- Profil znajomego otworzysz na liście znajomych, a gracza z poczekalni po
+  naciśnięciu jego odznaki z lupą.
 
 EKWIPUNEK
 Magnetofon   Przynęta na Echo i Chór. Ludzki głos ściąga je nawet w pościgu.
@@ -236,6 +277,7 @@ FILM
 Przed nową grą leci film (półtorej minuty): co się stało tej nocy. Pominiesz
 go klawiszem Esc albo przyciskiem "Pomiń". Filmy lecą też po ewakuacji,
 o północy, pięć lat później, nad Warszawą, przy nasuwaniu Arki i na końcu.
+Napisy końcowe przyspieszysz strzałką w dół, myszą albo palcem.
 
 WINDOWS
 Uruchom Windows\Blok4.exe. Niczego nie trzeba instalować.
@@ -261,6 +303,7 @@ G lub Q            rzut nakrętką
 1-9 lub Tab        wybór przedmiotu
 X                  użycie przedmiotu
 I                  plecak: wszystkie przedmioty i co robią
+K                  telefon (w 2016 roku)
 T                  umiejętność roli
 M                  minimapa: pokaż albo ukryj
 V                  potwory słyszą twój głos: włącz albo wyłącz
@@ -311,6 +354,8 @@ i tag nigdy się nie zmienia, nawet gdy zmienisz nazwę.
   zaproszenie razem z kodem, więc nie musi go wpisywać.
 - "Widzą, co robię": wszystko, tylko że gram albo nic. Znajomi osób, z którymi
   grasz, też widzą twoją nazwę.
+- Twój profil widzą znajomi i gracze w poczekalni, ale tylko wtedy, gdy
+  "Widzą, co robię" jest ustawione na "Wszystko".
 - Kogoś możesz usunąć albo zablokować. O blokadzie się nie dowie.
 - Tag jest zapisany w folderze gry na tym urządzeniu. Na telefonie znika razem
   z odinstalowaną grą, więc nową wersję instaluj na wierzch.
