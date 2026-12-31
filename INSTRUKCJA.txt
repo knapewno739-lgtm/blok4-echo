@@ -1,5 +1,23 @@
 BLOK 4: ECHO
-Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.2.0.
+Horror z pierwszej osoby. Czarnobyl, 1986 i 2016. Wersja 4.3.0.
+
+NOWE W 4.3.0
+- Znajomi. Każdy ma stały tag po znaku #, który nigdy się nie zmienia.
+  Dodajesz kogoś po tagu, a gdy się zgodzi, widzisz, czy gra i co robi.
+  Możesz do niego dołączyć albo go zaprosić.
+- Nowy silnik gry przez internet, ECHOLINIA. Trzyma stałe łącze
+  z listą gier i sam wraca po zerwaniu połączenia.
+- Fizyka otoczenia. Krzesła, kubki, puszki i kartony da się kopnąć
+  i przewrócić, lampy i kable się bujają, a papiery i kurz podrywają się,
+  gdy biegniesz. Uwaga: kopnięta rzecz hałasuje.
+- W 2016 roku chwilę po tobie pod elektrownię przyjeżdża ktoś nowy. Mówi, że
+  to on zlecił budowę Arki, i wie o niej więcej, niż powinien.
+- Nowe auto z pełnym wnętrzem: Nokturn 4.
+- Nowe ikony graczy i ról oraz znak "na żywo" przy każdym, kto gra w trybie
+  streamera.
+- Odświeżone menu, pauza, mapa strefy, rozmowy i pomoc.
+- Odnowieni ludzie, potwory, pokoje i miasto w filmach.
+- W sieci wszyscy muszą mieć wersję 4.3.0.
 
 NOWE W 4.2.0
 - Tryb streamera. Gdy nadajesz grę na żywo, ukrywa nazwy graczy, adresy,
@@ -250,6 +268,7 @@ B                  rozmowa z graczami (przytrzymaj)
 F9                 tryb streamera
 Esc                pauza
 F1 lub `           konsola
+W menu na padzie: strzałki albo lewa gałka, A wybiera, B cofa.
 
 STEROWANIE NA TELEFONIE
 Lewa strona ekranu   drążek ruchu (wypchnij daleko w przód, aby biec)
@@ -262,7 +281,7 @@ jest cel i ile do niego metrów. Gdy celu nie widać, przy rombie jest strzałka
 w jego stronę. Zagadek romb nie rozwiązuje: prowadzi tylko tam, gdzie trzeba
 szukać. Wyłączysz go w "Ustawienia", "Rozgrywka", "Znacznik zadania".
 Na minimapie strzałka to ty, jasny stożek to pole widzenia, romb to cel,
-kropki to pozostali gracze w kolorach swoich ról, a krzyżyk to ktoś, kto leży.
+znaczki ról to pozostali gracze, a trójkąt to ktoś, kto leży.
 Litera N wskazuje północ. Potworów na niej nie ma. Kto gra Echem, nie widzi
 na niej ludzi. Wyłączysz ją w ustawieniach.
 
@@ -272,10 +291,31 @@ menu i pauzy, klawiszem F9 albo w "Ustawienia", "Obraz".
 - Zamiast nazw graczy widać "Badacz 1", "Badacz 2" i tak dalej.
 - Adresy, kod kampanii, nazwa mikrofonu i wiadomości innych są zakryte. Kod
   dalej skopiujesz przyciskiem, a przytrzymanie "Pokaż" odkrywa go na chwilę.
+- Tak samo zakryte są tagi, nazwy znajomych i zaproszenia.
 - Znika to, co widzom niepotrzebne: wersja gry, drobne opisy i podpowiedzi
   klawiszy, które już znasz.
+- Inni gracze widzą przy tobie znak "na żywo", więc wiedzą, że są na wizji.
 Tryb ukrywa tylko to, co rysuje gra. Głosów innych graczy ani powiadomień
 systemu nie zakryje.
+
+ZNAJOMI
+Przycisk "Znajomi" jest w menu, w pauzie, w poczekalni i w "Gra z innymi".
+Twój tag stoi po nazwie, na przykład Badacz#ABCD-EFGH. Gra nadaje go raz
+i tag nigdy się nie zmienia, nawet gdy zmienisz nazwę.
+1. Podaj znajomemu swój tag (przycisk "Kopiuj") albo wpisz jego tag w polu
+   "Dodaj po tagu". W poczekalni wystarczy plus przy graczu.
+2. Druga osoba przyjmuje zaproszenie. Dojdzie także wtedy, gdy teraz nie gra.
+3. Na liście widzisz, czy ktoś gra i co robi: menu, poczekalnia, misja, jazda
+   autem, film, z kim gra i czy nadaje na żywo.
+- "Dołącz" wprowadza cię do jego poczekalni. "Zaproś do gry" wysyła mu
+  zaproszenie razem z kodem, więc nie musi go wpisywać.
+- "Widzą, co robię": wszystko, tylko że gram albo nic. Znajomi osób, z którymi
+  grasz, też widzą twoją nazwę.
+- Kogoś możesz usunąć albo zablokować. O blokadzie się nie dowie.
+- Tag jest zapisany w folderze gry na tym urządzeniu. Na telefonie znika razem
+  z odinstalowaną grą, więc nową wersję instaluj na wierzch.
+- To, co robisz, jest zaszyfrowane i odczytają to tylko twoi znajomi.
+- Znajomi potrzebują internetu włączonego w ustawieniach.
 
 GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
 1. Jedna osoba: "Gra z innymi", potem pod "Załóż grę" wybiera "Internet".
@@ -288,6 +328,7 @@ GRA PRZEZ INTERNET (2 do 4 osób, komputery i telefony razem)
   szybkiej ucieczki może wejść każdy, kto ma tę samą wersję.
 - Po pięciu złych kodach host przez pół minuty nikogo nie wpuszcza.
 - Grę na liście widzi każdy, kto ma tę samą wersję, ale kodu tam nie ma.
+  Gdy ktoś gra w innej wersji, pod listą jest o tym zdanie.
 - Lista gier idzie przez darmowe publiczne serwery (HiveMQ i EMQX). Trafia tam
   nazwa hosta, poziom, liczba graczy i to, czy gra jest na kod. Nie wpisuj w nazwie swoich danych.
   Adresy do połączenia są zaszyfrowane i zna je tylko host i dołączający.

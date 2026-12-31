@@ -20,7 +20,7 @@
   <a href="#prywatność">Prywatność</a>
 </p>
 
-![Echo chwyta gracza w korytarzu Bloku 4](grafika/atak.jpg)
+![Echo dopada gracza w korytarzu Bloku 4](grafika/atak.jpg)
 
 ## Kampania
 
@@ -46,6 +46,10 @@ Jest kwiecień 1991. Ludzie wracają do Prypeci, w oknach znów palą się świa
 ### Trzydzieści lat później
 
 Jest listopad 2016. Doktor Marek Zieliński, badacz z Warszawy, widzi w wiadomościach, że nad zniszczony blok nasuwają stalową Arkę. W tle relacji ktoś czyta listę obecności. Ostatnie nazwisko należy do jego brata.
+
+Kwadrans po tobie pod szlaban podjeżdża granatowe coupe. Kierowca przedstawia się jako główny kierownik, który zlecił budowę Arki. Zna twoje nazwisko i wie, przed czym ona naprawdę ma chronić.
+
+![Granatowy Nokturn stoi za szlabanem, a kierowca właśnie z niego wysiadł](grafika/nokturn.jpg)
 
 ![Przelot nad Warszawą](grafika/warszawa.jpg)
 
@@ -83,13 +87,14 @@ Jest listopad 2016. Doktor Marek Zieliński, badacz z Warszawy, widzi w wiadomo�
 | **Suwnicowy** | wisi pod stropem i opada na tego, kto stoi za długo | budzik |
 | **Chór** | powolny, świetnie słyszy i mówi cudzymi głosami | magnetofon |
 
-Miernik na ekranie pokazuje, jak daleko cię słychać. Możesz pozwolić, żeby potwory słyszały też twój prawdziwy głos z mikrofonu.
+Miernik na ekranie pokazuje, jak daleko cię słychać. Liczy się każdy krok i każda kopnięta rzecz: krzesła, puszki i kartony naprawdę się przewracają. Możesz pozwolić, żeby potwory słyszały też twój prawdziwy głos z mikrofonu.
 
 ## Razem
 
 - **Od 2 do 4 osób** przez internet albo Wi-Fi, komputery i telefony w jednej grze.
 - **Kampania online na kod.** Host podaje cztery cyfry i wchodzą tylko ci, którzy je mają.
 - **Rozmowa głosowa na żywo.** Blisko głos dobiega z postaci, z daleka przez krótkofalówkę. Mówisz po przytrzymaniu klawisza albo cały czas.
+- **Znajomi po stałym tagu.** Każdy gracz ma tag po znaku `#`, który nigdy się nie zmienia. Na liście widać, kto gra i co robi, a jednym przyciskiem dołączasz albo zapraszasz.
 - **Kampania w grupie** albo szybka ucieczka z jednego miejsca.
 - **Trzy role:** Fizyk, Inżynier i Echo, czyli gracz sterujący potworem (tylko w szybkiej ucieczce).
 - **Ekipa sterowana przez grę:** do czterech towarzyszy, komenda `team` w konsoli.
@@ -98,7 +103,7 @@ Wszyscy muszą mieć tę samą wersję gry.
 
 ## Na żywo
 
-**Tryb streamera** jest dla tych, którzy nadają grę. Włączasz go ikoną w menu albo klawiszem F9. Ukrywa nazwy graczy, adresy, kod gry, wiadomości od innych i zbędne napisy, a sama gra wygląda tak samo.
+**Tryb streamera** jest dla tych, którzy nadają grę. Włączasz go ikoną w menu albo klawiszem F9. Ukrywa nazwy graczy, adresy, kod gry, wiadomości od innych i zbędne napisy, a sama gra wygląda tak samo. Pozostali gracze widzą przy tobie znak „na żywo”.
 
 ## Instalacja
 
@@ -112,6 +117,7 @@ O nowej wersji gra powie sama, na dole menu.
 
 - **Mikrofon** jest domyślnie wyłączony. Są dwie osobne zgody. "Potwory słyszą mój głos" sprawdza tylko, jak głośno jest w danej chwili, i niczego nie wysyła. "Rozmowa z graczami" wysyła twój głos na żywo do graczy w tej samej grze, przez urządzenie hosta i bez szyfrowania. Gra nigdzie go nie zapisuje.
 - **Gra przez internet.** Na publiczne serwery HiveMQ i EMQX trafia nazwa hosta, poziom, liczba graczy i informacja, że gra jest na kod. Widzi to każdy, kto ma tę samą wersję, ale samego kodu tam nie ma. Adresy do połączenia są zaszyfrowane, a rozgrywka idzie bezpośrednio między graczami. Internet wyłączysz w ustawieniach.
+- **Znajomi.** Zaproszenia i to, co robisz w grze, idą przez te same publiczne serwery, ale zaszyfrowane. Odczytają je tylko osoby, które przyjmiesz. Wybierasz, czy widzą wszystko, tylko to, że grasz, czy nic.
 
 ---
 
